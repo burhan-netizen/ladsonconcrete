@@ -2,6 +2,7 @@
 import re,html,json,datetime,os
 from PIL import Image
 from services import S
+from reviews_page import GROUPS,REPEAT,FIRST
 os.chdir('..'); idx=open('index.html').read(); B='https://www.ladsonconcretefl.com'; D='2026-12-30'
 e=lambda s:html.escape(s,quote=True).replace('&#x27;',"'")
 css=re.search(r'<style>(.*?)</style>',idx,re.S).group(1).replace('url(assets/','url(/assets/')
@@ -59,7 +60,7 @@ for s in S:
 <meta property="og:image" content="{og}">
 <meta name="twitter:card" content="summary_large_image">
 {head0.strip()}
-<link rel="stylesheet" href="/assets/site.css?v=1">
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <script>document.documentElement.classList.add('js');window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
@@ -75,7 +76,7 @@ for s in S:
       <h1>{s['h1']}</h1>
       <p class="sub">{e(s['sub'])}</p>
       <div class="hero-ctas"><a class="btn btn-teal" href="#quote">Get a Free Estimate</a>{call.replace('btn-teal','btn-ghost')}</div>
-      <a class="gline" href="/#reviews">{stars}<span>5.0 from 43 Google reviews</span></a>
+      <a class="gline" href="/reviews">{stars}<span>5.0 from 43 Google reviews</span></a>
     </div>
     <div class="phero-img">{tag(hi,ha,True,'fetchpriority="high"')}</div>
   </div>
@@ -108,7 +109,7 @@ for s in S:
 
 <section class="pad" id="page-reviews">
   <div class="wrap">
-    <div class="sec-head"><h2 class="h2 rv" style="margin-top:0">What customers <em>say</em></h2><a class="btn btn-line" href="/#reviews">Read all 43 reviews</a></div>
+    <div class="sec-head"><h2 class="h2 rv" style="margin-top:0">What customers <em>say</em></h2><a class="btn btn-line" href="/reviews">Read all 43 reviews</a></div>
     <ul class="prev-grid">{''.join(cards[r].replace('class="gr more"','class="gr"') for r in s['rev'])}</ul>
   </div>
 </section>
@@ -140,9 +141,55 @@ for s in S:
 '''
     assert '\u2014' not in page and '\u2013' not in page,s['slug']
     open(s['slug']+'.html','w').write(page)
+
+# ---- /reviews ----
+def rc(n,t=None):
+    c=cards[n].replace('class="gr more"','class="gr"')
+    return c.replace('<span>Google review</span>',f'<span>Google review: {e(t)}</span>') if t else c
+u=B+'/reviews'; T='Ladson Concrete Reviews | Jacksonville, FL Concrete'; DS='Read all 43 Google reviews of Ladson Concrete, sorted by job: driveways, patios, garage aprons, shop slabs and pads. Rated 5.0 on Google.'
+assert len(DS)<=165
+used=[n for g in GROUPS for n,_ in g['r']]+[n for n,_ in REPEAT]; assert len(set(used))==len(used)
+rest=[n for n in cards if n not in used]; rest.sort(key=lambda n:(FIRST.index(n) if n in FIRST else 9,'norev' in cards[n])); assert len(rest)+len(used)==43
+ld={"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":u,"url":u,"name":T,"description":DS,"about":{"@id":B+"/#business"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":B+"/"},{"@type":"ListItem","position":2,"name":"Reviews","item":u}]}]}
+page=open(S[0]['slug']+'.html').read()
+page=page.replace(e(S[0]['title']),e(T)).replace(e(S[0]['desc']),e(DS)).replace(B+'/'+S[0]['slug'],u)
+page=re.sub(r'<script type="application/ld\+json">.*?</script>',lambda m:'<script type="application/ld+json">'+json.dumps(ld)+'</script>',page,count=1,flags=re.S)
+main=f'''<main>
+<section class="phero" id="hero">
+  <div class="wrap phero-grid">
+    <div>
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / Reviews</nav>
+      <h1>Ladson Concrete reviews, <em>sorted by job</em></h1>
+      <p class="sub">All 43 Google reviews, word for word. Find the ones about the kind of work you need, then ask Gage for a free estimate.</p>
+      <div class="hero-ctas"><a class="btn btn-teal" href="#quote">Get a Free Estimate</a>{call.replace('btn-teal','btn-ghost')}</div>
+    </div>
+    <div class="rscore"><b>5.0</b>{stars}<p>From 43 Google reviews. Every one is five stars.</p><a class="btn btn-line" href="{prof}" target="_blank" rel="noopener">See them on Google</a></div>
+  </div>
+</section>
+
+<section class="pad"><div class="wrap">
+{''.join(f'''<div class="rgroup"><div><h2>{e(g['h'])}</h2><p class="rp">{e(g['p'])}</p><a class="btn btn-line" href="/{g['link']}">{e(g['cta'])}</a><figure>{tag(g['photo'][0],g['photo'][1]+', by Ladson Concrete in Northeast Florida')}<figcaption>From our job photos.</figcaption></figure></div><ul>{''.join(rc(n,t) for n,t in g['r'])}</ul></div>''' for g in GROUPS)}
+</div></section>
+
+<section class="dark pad"><div class="wrap">
+  <h2 class="h2" style="margin-top:0">They called him <em>back</em></h2>
+  <p class="lead">These customers have used Ladson Concrete more than once.</p>
+  <ul class="rep-grid">{''.join(rc(n,t) for n,t in REPEAT)}</ul>
+</div></section>
+
+<section class="pad"><div class="wrap">
+  <h2 class="h2" style="margin-top:0">More from <em>Google</em></h2>
+  <ul class="gr-list open" style="margin-top:36px">{''.join(rc(n) for n in rest)}</ul>
+</div></section>
+
+{contact}
+</main>'''
+page=re.sub(r'<main>.*?</main>',lambda m:main,page,count=1,flags=re.S)
+assert '\u2014' not in page and page.count('<li class="gr')==43
+open('reviews.html','w').write(page)
 sm=open('sitemap.xml').read(); sm=re.sub(r'\s*<!--svc-->.*?<!--/svc-->','',sm,flags=re.S)
 sm=re.sub(r'<lastmod>[^<]*</lastmod>',f'<lastmod>{D}</lastmod>',sm,count=1)
-sm=sm.replace('</urlset>','  <!--svc-->\n'+''.join(f'  <url><loc>{B}/{s["slug"]}</loc><lastmod>{D}</lastmod></url>\n' for s in S)+'  <!--/svc-->\n</urlset>')
+sm=sm.replace('</urlset>','  <!--svc-->\n'+''.join(f'  <url><loc>{B}/{s["slug"]}</loc><lastmod>{D}</lastmod></url>\n' for s in S)+f'  <url><loc>{B}/reviews</loc><lastmod>{D}</lastmod></url>\n'+'  <!--/svc-->\n</urlset>')
 open('sitemap.xml','w').write(sm)
-l=open('llms.txt').read(); l=re.sub(r'\n- \[(?!Home).*','',l).rstrip()+''.join(f'\n- [{s["name"]}]({B}/{s["slug"]}): {s["sub"].split(". ")[0].rstrip(".")}' for s in S)+'\n'
+l=open('llms.txt').read(); l=re.sub(r'\n- \[(?!Home).*','',l).rstrip()+''.join(f'\n- [{s["name"]}]({B}/{s["slug"]}): {s["sub"].split(". ")[0].rstrip(".")}' for s in S)+f'\n- [Reviews]({B}/reviews): all 43 Google reviews, sorted by job\n'
 open('llms.txt','w').write(l); print(len(S),'pages')

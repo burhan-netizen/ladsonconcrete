@@ -293,8 +293,8 @@ header.site.scrolled{box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
 .gr .norev{color:var(--muted)}
 .gr .stars svg{width:18px;height:18px}
 .js .gr-list:not(.open) .more{display:none}
-.gr-more{text-align:center;margin:12px 0 32px}
-html:not(.js) .gr-more{display:none}
+.gr-more{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:12px 0 32px}
+html:not(.js) #grBtn{display:none}
 @media(max-width:980px){.gr-list{columns:2}}
 @media(max-width:640px){.gr-list{columns:1}}
 
@@ -527,3 +527,21 @@ input,textarea,select{-webkit-user-select:text;user-select:text}
 @media(max-width:640px){.opts{grid-template-columns:1fr}.phero{padding:34px 0 50px}.pgal{column-gap:12px}.pgal .gitem{margin-bottom:12px}}
 @media(max-width:900px){.phero h1{font-size:clamp(22px,7.3vw,50px)}}
 img[src*="tractor-truck-trailer"]{object-position:88% center!important}
+/* reviews page */
+.rgroup{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start;padding:52px 0;border-top:1px solid var(--line)}
+.rgroup:first-of-type{border-top:0;padding-top:0}
+.rgroup>*{min-width:0}
+.rgroup h2{font-size:clamp(28px,3.2vw,40px);font-weight:850;text-transform:uppercase}
+.rgroup p.rp{color:var(--muted);margin:14px 0 20px;max-width:420px}
+.rgroup figure{margin:26px 0 0}
+.rgroup figure img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.rgroup figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.rgroup ul,.rep-grid{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.rep-grid{grid-template-columns:repeat(2,1fr);margin-top:36px}
+.rgroup .gr,.rep-grid .gr{margin:0}
+.rep-grid .gr{color:var(--text)}
+.rscore{background:#fff;color:var(--text);border-radius:24px;padding:36px;max-width:420px;justify-self:end;width:100%}
+.rscore>b{display:block;font-size:88px;line-height:1;font-weight:900}
+.rscore .stars svg{width:28px;height:28px}
+.rscore p{margin:14px 0 22px}
+@media(max-width:900px){.rgroup{grid-template-columns:1fr;gap:26px;padding:42px 0}.rscore{justify-self:start;max-width:none}.rep-grid{grid-template-columns:1fr}}
