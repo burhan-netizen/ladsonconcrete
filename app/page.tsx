@@ -3,13 +3,13 @@ import Link from "next/link";
 import { Suspense } from "react";
 import business from "@/data/business.schema.json";
 import homeFaq from "@/data/home-faq.json";
-import { PHOTO_COUNT, REVIEW_COUNT, projects, review, reviews, towns } from "@/lib/data";
+import { PHOTO_COUNT, REVIEW_COUNT, projects, reviews, towns } from "@/lib/data";
 import { faqPage, meta } from "@/lib/schema";
 import { GOOGLE_PROFILE, GOOGLE_REVIEW, SITE, SMS_PHOTO, TEL } from "@/lib/site";
 import AreaMap from "@/components/AreaMap";
-import Gallery from "@/components/Gallery";
 import Hero from "@/components/Hero";
-import ReviewRail from "@/components/Reviews";
+import NameWall from "@/components/NameWall";
+import Showcase from "@/components/Showcase";
 import ServicesExplorer from "@/components/ServicesExplorer";
 import Underneath from "@/components/Underneath";
 import { Call, Estimate, FaqList, FinalCta, JsonLd, Lines, Photo } from "@/components/ui";
@@ -37,11 +37,8 @@ const CAPS = [
   ["Entrance pads", "Dock approaches, roll-up doors and building entries."],
   ["Commercial sidewalks", "Straight runs along buildings, roads and lots."],
 ];
-const Cap = ({ title, text }: { title: string; text: string }) => <p className="mt-4 max-w-[30em]"><b className="font-bold">{title}.</b> <span className="text-char">{text}</span></p>;
 
 export default function Home() {
-  const lead = review("Carolyn");
-  const rail = reviews.filter((r) => r.text && r.text.length < 340 && r.name !== "Carolyn");
   return (
     <>
       <JsonLd graph={[
@@ -57,14 +54,14 @@ export default function Home() {
         <div className="wrap">
           <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-[2.35fr_1fr_1fr_0.8fr] lg:items-end lg:gap-x-10">
             <div className="col-span-2 lg:col-span-1">
-              <p className="disp whitespace-nowrap text-[clamp(5.4rem,15.6vw,16.5rem)] leading-[0.78] tracking-[-0.035em]"><span data-count="17000">17,000</span></p>
-              <div className="dim mt-5 text-teal-ink lg:mt-7" data-draw />
+              <p className="disp whitespace-nowrap text-[clamp(5.4rem,15.6vw,16.5rem)] leading-[0.78] tracking-[-0.035em]"><span>17,000</span></p>
+              <div className="dim mt-5 text-teal-ink lg:mt-7" />
               <p className="mt-3 text-[17px]"><b className="font-bold">Square feet.</b> The scale of our largest projects.</p>
             </div>
             {[[String(PHOTO_COUNT), "Job photos", "in our gallery. All ours."], [String(REVIEW_COUNT), "Google reviews", "rated 5.0 overall."], ["0", "On-site estimate", "from Gage himself."]].map(([n, a, b], i) => (
               <div key={a} className={i === 2 ? "max-lg:col-span-2" : ""}>
-                <p className="disp text-[clamp(3.6rem,6.6vw,7rem)] leading-[0.8] tracking-[-0.03em]">{i === 2 ? "$0" : <span data-count={n}>{n}</span>}</p>
-                <div className="dim mt-4 text-teal-ink lg:mt-7" data-draw />
+                <p className="disp text-[clamp(3.6rem,6.6vw,7rem)] leading-[0.8] tracking-[-0.03em]">{i === 2 ? "$0" : <span>{n}</span>}</p>
+                <div className="dim mt-4 text-teal-ink lg:mt-7" />
                 <p className="mt-3 text-[17px] leading-snug"><b className="font-bold">{a}</b> {b}</p>
               </div>
             ))}
@@ -76,46 +73,13 @@ export default function Home() {
       <Suspense><ServicesExplorer /></Suspense>
       <Suspense><Underneath /></Suspense>
 
-      {/* Featured work */}
-      <section id="work" className="bg-paper pt-[clamp(76px,9.5vw,168px)]">
-        <div className="wrap relative">
-          <div className="grid gap-y-8 lg:grid-cols-12 lg:gap-x-8">
-            <div className="relative z-10 lg:col-span-7 lg:col-start-1 lg:row-start-1 lg:pt-24">
-              <h2 className="h-xl lg:-mr-[9vw]"><Lines lines={["See what", "we've poured."]} /></h2>
-              <p className="lead mt-8 max-w-[25em]">Every photo here is our own work, taken on site around Jacksonville and North Florida.</p>
-            </div>
-            <div className="lg:col-span-6 lg:col-start-7 lg:row-start-1">
-              <Photo src="/assets/work/gated-entrance-driveway-sunset.webp" alt="Concrete drive through a gated entrance at sunset" sizes="(min-width:1024px) 48vw, 92vw" mask="up" par pos="50% 60%" className="aspect-[4/5] lg:ml-[4vw]" />
-              <div className="lg:ml-[4vw]"><Cap title="Gated entrance drive" text="New concrete between the posts, photographed at sundown." /></div>
-            </div>
-          </div>
+      {/* Six jobs, then every photo in a full-screen gallery */}
+      <section id="work" className="overflow-clip bg-paper pt-[clamp(70px,8vw,140px)]">
+        <div className="wrap mb-8 grid items-end gap-x-8 gap-y-4 lg:mb-14 lg:grid-cols-12">
+          <h2 className="h-xl lg:col-span-8">See what we&apos;ve poured.</h2>
+          <p className="lead lg:col-span-4">Swipe through six of our jobs. Every photo is our own work, taken on site.</p>
         </div>
-        <figure className="mt-16 lg:mt-32">
-          <Photo src="/assets/work/large-pole-barn-pavilion-slab.webp" alt="Concrete slab under a large pole barn pavilion at dusk" sizes="100vw" mask="right" par pos="50% 62%" className="aspect-[4/3] lg:aspect-[2.3/1]" />
-          <figcaption className="wrap"><Cap title="Large pole barn slab" text="An open-sided barn, photographed at dusk." /></figcaption>
-        </figure>
-        <div className="wrap mt-16 grid gap-6 lg:mt-32 lg:grid-cols-12 lg:gap-x-8">
-          <div className="lg:col-span-5"><Photo src="/assets/work/stamped-red-patio-sunset.webp" alt="Red stamped and stained concrete patio at sunset" sizes="(min-width:1024px) 40vw, 92vw" mask="up" className="aspect-[3/4]" pos="50% 70%" /></div>
-          <div className="flex flex-col justify-end lg:col-span-3">
-            <h3 className="h-md">Stamped and stained patio</h3>
-            <p className="mt-4 text-char">Stamped to look like cut stone, then stained deep red. The smaller photo is the same patio after sealing.</p>
-            <Link href="/stamped-concrete" className="tlink mt-2 self-start">More stamped work</Link>
-          </div>
-          <div className="max-lg:w-3/5 lg:col-span-3 lg:col-start-10 lg:mb-40 lg:self-start"><Photo src="/assets/work/stamped-red-patio.webp" alt="The same stamped patio after sealing" sizes="(min-width:1024px) 24vw, 56vw" mask="left" className="aspect-square" pos="50% 55%" /></div>
-        </div>
-        <div className="wrap mt-16 lg:mt-24">
-          <div className="grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-x-8">
-            <div className="order-2 lg:order-1 lg:col-span-3">
-              <h3 className="h-md">Pool deck</h3>
-              <p className="mt-4 text-char">New concrete around the pool and out from the covered patio.</p>
-              <Link href="/pool-decks" className="tlink mt-2">More pool decks</Link>
-            </div>
-            <Photo src="/assets/work/pool-deck-two-story-home.webp" alt="New concrete pool deck behind a two-story home" sizes="(min-width:1024px) 70vw, 92vw" mask="right" par pos="50% 60%" className="order-1 aspect-[5/4] lg:order-2 lg:col-span-9 lg:aspect-[1.9/1]" />
-          </div>
-        </div>
-        <div className="wrap pb-[clamp(76px,9.5vw,150px)] pt-20 lg:pt-36">
-          <Suspense><Gallery items={projects} filters heading={<h2 className="h-lg mb-6">All {PHOTO_COUNT} job photos</h2>} /></Suspense>
-        </div>
+        <Suspense><Showcase projects={projects} /></Suspense>
       </section>
 
       {/* Commercial scale */}
@@ -136,7 +100,7 @@ export default function Home() {
             </div>
           </div>
           <figure className="lg:col-span-6 lg:col-start-7">
-            <div data-aperture><Photo src="/assets/commercial-pad.webp" alt="New concrete pad poured in a commercial parking lot" sizes="(min-width:1024px) 50vw, 92vw" pos="50% 60%" className="aspect-[4/3] lg:aspect-[1/1.02]" /></div>
+            <div><Photo src="/assets/commercial-pad.webp" alt="New concrete pad poured in a commercial parking lot" sizes="(min-width:1024px) 50vw, 92vw" pos="50% 60%" className="aspect-[4/3] lg:aspect-[1/1.02]" /></div>
             <figcaption className="mt-4 text-white/80">New section in a commercial parking lot, taped off while it cures.</figcaption>
           </figure>
         </div>
@@ -145,7 +109,7 @@ export default function Home() {
       {/* Owner */}
       <section id="about" className="bg-paper">
         <div className="grid lg:grid-cols-12">
-          <Photo src="/assets/work/driveway-extension-crew.webp" alt="Ladson Concrete crew extending a driveway at sunset" sizes="(min-width:1024px) 50vw, 100vw" mask="right" par pos="50% 38%" className="aspect-[1/1] lg:col-span-6 lg:aspect-auto lg:min-h-[900px]" />
+          <Photo src="/assets/work/driveway-extension-crew.webp" alt="Ladson Concrete crew extending a driveway at sunset" sizes="(min-width:1024px) 50vw, 100vw" pos="50% 38%" className="aspect-[1/1] lg:col-span-6 lg:aspect-auto lg:min-h-[900px]" />
           <div className="flex flex-col justify-center px-[var(--gut)] py-16 lg:col-span-6 lg:py-32 lg:pl-[5.5vw]">
             <h2 className="h-xl"><Lines lines={["You'll deal", "directly", "with Gage."]} /></h2>
             <div className="mt-9 max-w-[33em] space-y-4 text-[18px]">
@@ -162,20 +126,16 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Reviews */}
-      <section id="reviews" className="sec bg-paper">
+      {/* Reviews: every customer by name */}
+      <section id="reviews" className="sec dark overflow-clip bg-ink">
         <div className="wrap">
-          <h2 className="h-md">What our customers say.</h2>
-          <figure className="mt-8 grid gap-x-8 gap-y-7 lg:mt-12 lg:grid-cols-12">
-            <blockquote className="lg:col-span-12">
-              <p className="disp text-[clamp(2.5rem,6.3vw,6.9rem)] leading-[0.93]">&ldquo;They also took great care not to damage the surrounding yard and cleaned up thoroughly before leaving.&rdquo;</p>
-            </blockquote>
-            <figcaption className="lg:col-span-3"><b className="text-[19px] font-bold">{lead.name}</b><span className="block text-mute">{lead.job}. Google review, 5 stars</span></figcaption>
-            <details className="lg:col-span-8 lg:col-start-5"><summary className="tlink list-none [&::-webkit-details-marker]:hidden">Read Carolyn&apos;s full review</summary><p className="mt-3 max-w-[44em] text-char">{lead.text}</p></details>
-          </figure>
-          <div className="mt-14 lg:mt-24"><Suspense><ReviewRail items={rail} filters={["Driveways", "Patios", "Garages, shops & slabs", "Repeat customers"]} /></Suspense></div>
-          <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-3">
-            <Link href="/reviews" className="btn btn-petrol">Read More Reviews</Link>
+          <div className="mb-9 grid items-end gap-x-8 gap-y-4 lg:mb-16 lg:grid-cols-12">
+            <h2 className="h-xl lg:col-span-8">{REVIEW_COUNT} names. Pick one.</h2>
+            <p className="lead text-white/85 lg:col-span-4">Everyone here reviewed Ladson Concrete on Google. Tap a name to read what they wrote.</p>
+          </div>
+          <Suspense><NameWall items={reviews} start="Kevin Messina" /></Suspense>
+          <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-3">
+            <Link href="/reviews" className="btn">Read All Reviews</Link>
             <a href={GOOGLE_PROFILE} target="_blank" rel="noopener" className="tlink">View on Google</a>
             <a href={GOOGLE_REVIEW} target="_blank" rel="noopener" className="tlink">Leave a Review</a>
           </div>

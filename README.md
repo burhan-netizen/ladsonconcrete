@@ -20,10 +20,11 @@ Next.js (App Router), TypeScript, Tailwind and GSAP. Every page is prerendered. 
 | Homepage questions, business schema | `data/home-faq.json`, `data/business.schema.json` |
 | County map | `data/map.json`, rebuilt with `npm run map` from US Census outlines |
 | Colors, type, buttons, photo masks | `app/globals.css` |
-| Scroll motion | `components/motion` |
+| Six-job showcase with the concrete pour | `components/Showcase.tsx`, `components/pour.ts` |
+| Wall of reviewer names | `components/NameWall.tsx` |
 | Estimate builder | `components/EstimateBuilder.tsx`, `app/api/lead/route.ts`, `lib/lead-email.ts` |
 
-To add an estimate button anywhere, use `<Estimate source="Where it is" type="Driveway" />`. To add scroll motion, use the attributes listed at the top of `components/motion/Scenes.tsx`.
+To add an estimate button anywhere, use `<Estimate source="Where it is" type="Driveway" />`.
 
 A new page also needs a line in `public/sitemap.xml` and `public/llms.txt`.
 

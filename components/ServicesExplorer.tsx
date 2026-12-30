@@ -28,10 +28,9 @@ export default function ServicesExplorer() {
   const [on, setOn] = useState(0);
   const [open, setOpen] = useState(true);
   const [seen, setSeen] = useState([0]); // closed rows load their photo only once opened
-  const [back, setBack] = useState(false);
   const t = useRef<ReturnType<typeof setTimeout>>(undefined);
   const wide = () => window.matchMedia("(min-width:1000px)").matches;
-  const pick = (n: number) => { if (n !== on) { setBack(n < on); setOn(n); if (!seen.includes(n)) setSeen([...seen, n]); } setOpen(true); };
+  const pick = (n: number) => { if (n !== on) { setOn(n); if (!seen.includes(n)) setSeen([...seen, n]); } setOpen(true); };
   const s = S[on];
   return (
     <section id="services" className="sec bg-paper">
@@ -68,7 +67,7 @@ export default function ServicesExplorer() {
           </div>
           <div className="hidden min-[1000px]:block">
             <div className="sticky top-[96px]">
-              <PhotoStack vert back={back} className="h-[min(54vh,560px)]" slides={S} index={on} sizes="(min-width:1000px) 44vw, 1px" />
+              <PhotoStack className="h-[min(54vh,560px)]" slides={S} index={on} sizes="(min-width:1000px) 44vw, 1px" />
               <div key={on} className="step-in pt-5" aria-live="polite">
                 <p className="max-w-[34em] text-[18px]">{s.d}</p>
                 <Links s={s} />

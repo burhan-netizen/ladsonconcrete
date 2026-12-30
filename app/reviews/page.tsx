@@ -35,7 +35,7 @@ export default function ReviewsPage() {
         {groups.groups.map((g, i) => (
           <section key={g.title} className="wrap grid gap-x-8 gap-y-8 py-10 lg:grid-cols-12 lg:py-16">
             <div className={i % 2 ? "lg:col-span-4 lg:col-start-9 lg:row-start-1" : "lg:col-span-4"}>
-              <Photo src={g.photo} alt={`${g.alt}, by Ladson Concrete`} sizes="(min-width:1024px) 32vw, 92vw" mask={i % 2 ? "left" : "right"} className="aspect-[4/3] lg:aspect-square" pos="50% 60%" />
+              <Photo src={g.photo} alt={`${g.alt}, by Ladson Concrete`} sizes="(min-width:1024px) 32vw, 92vw" className="aspect-[4/3] lg:aspect-square" pos="50% 60%" />
               <p className="mt-3 text-[15px] text-mute">From our job photos.</p>
             </div>
             <div className={i % 2 ? "lg:col-span-7 lg:col-start-1 lg:row-start-1" : "lg:col-span-7 lg:col-start-6"}>

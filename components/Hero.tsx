@@ -12,14 +12,12 @@ const SLIDES = [
 
 export default function Hero() {
   const [i, setI] = useState(0);
-  const [back, setBack] = useState(false);
-  const go = (n: number, b = n < i) => { setBack(b); setI((n + SLIDES.length) % SLIDES.length); };
+  const go = (n: number) => { setI((n + SLIDES.length) % SLIDES.length); };
   const s = SLIDES[i];
   return (
     <section className="hero dark" id="hero" aria-label="Ladson Concrete">
       <div className="hero-media" role="group" aria-label="Project photos">
-        <PhotoStack slides={SLIDES} index={i} back={back} first sizes="(max-width:899px) 72vw, 100vw" />
-        <div className="hero-tint" aria-hidden />
+        <PhotoStack slides={SLIDES} index={i} first sizes="(max-width:899px) 72vw, 100vw" />
         <div className="hero-shade" aria-hidden />
       </div>
       <div className="relative z-10 mx-auto flex h-full max-w-[1920px] flex-col px-[var(--gut)] min-[900px]:pt-[var(--hd)]">
@@ -40,8 +38,8 @@ export default function Hero() {
             <div className="mb-4 hidden items-center justify-between min-[900px]:flex">
               <p className="pr-4 text-[15px] leading-tight text-white/85">{s.cap}</p>
               <div className="flex gap-1.5">
-                <button type="button" className="iconbtn !w-12 !justify-center" onClick={() => go(i - 1, true)} aria-label="Previous project type"><ArrowLeft size={19} aria-hidden /></button>
-                <button type="button" className="iconbtn !w-12 !justify-center" onClick={() => go(i + 1, false)} aria-label="Next project type"><ArrowRight size={19} aria-hidden /></button>
+                <button type="button" className="iconbtn !w-12 !justify-center" onClick={() => go(i - 1)} aria-label="Previous project type"><ArrowLeft size={19} aria-hidden /></button>
+                <button type="button" className="iconbtn !w-12 !justify-center" onClick={() => go(i + 1)} aria-label="Next project type"><ArrowRight size={19} aria-hidden /></button>
               </div>
             </div>
             <div className="grid grid-cols-3 gap-x-3 min-[900px]:block" role="group" aria-label="Choose a project type">

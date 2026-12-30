@@ -98,7 +98,7 @@ export default function Header() {
                     </div>
                   ))}
                   <div className="col-span-4">
-                    {seen ? <PhotoStack className="h-full min-h-[360px]" vert index={pv} slides={FLAT.map((f) => ({ src: f.src, alt: "" }))} sizes="30vw" /> : null}
+                    {seen ? <PhotoStack className="h-full min-h-[360px]" index={pv} slides={FLAT.map((f) => ({ src: f.src, alt: "" }))} sizes="30vw" /> : null}
                   </div>
                 </div>
               </div>

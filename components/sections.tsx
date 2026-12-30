@@ -74,7 +74,7 @@ export function Process() {
         <h2 className="h-lg">How the job goes.</h2>
         <ol className="mt-10 grid gap-x-8 gap-y-9 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:gap-x-0">
           {STEPS.map(([t, d], i) => (
-            <li key={t} className="lg:pr-8"><div className="dim mb-5 text-petrol lg:-mr-8" data-draw /><h3 className="h-sm">{t}</h3><p className="mt-2 max-w-[24em] text-char">{d}</p><span className="sr-only">Step {i + 1}</span></li>
+            <li key={t} className="lg:pr-8"><div className="dim mb-5 text-petrol lg:-mr-8" /><h3 className="h-sm">{t}</h3><p className="mt-2 max-w-[24em] text-char">{d}</p><span className="sr-only">Step {i + 1}</span></li>
           ))}
         </ol>
       </div>

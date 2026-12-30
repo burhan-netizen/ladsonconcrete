@@ -7,7 +7,6 @@ import { SITE } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import EstimateHost from "@/components/EstimateHost";
-import MotionRoot from "@/components/motion/MotionRoot";
 
 const display = localFont({ src: "./fonts/barlow-800.woff2", weight: "800", variable: "--f-display", display: "swap", adjustFontFallback: false, fallback: ["Arial Narrow", "sans-serif"] });
 const body = localFont({ src: "./fonts/archivo.woff2", weight: "100 900", variable: "--f-body", display: "swap" });
@@ -38,7 +37,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main" className="on-light">{children}</main>
         <Suspense><Footer /></Suspense>
         <EstimateHost />
-        <MotionRoot />
         {process.env.VERCEL ? <Script src="/_vercel/insights/script.js" strategy="lazyOnload" /> : null}
       </body>
     </html>

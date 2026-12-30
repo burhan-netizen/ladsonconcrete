@@ -19,11 +19,11 @@ export function JsonLd({ graph }: { graph: object[] }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c") }} />;
 }
 export function Dim({ children, className = "" }: { children?: React.ReactNode; className?: string }) {
-  return <div className={className} aria-hidden={children ? undefined : true}><div className="dim" data-draw />{children}</div>;
+  return <div className={className} aria-hidden={children ? undefined : true}><div className="dim" />{children}</div>;
 }
-export function Photo({ src, alt, sizes, className = "", pos, priority, mask, par }: { src: string; alt: string; sizes: string; className?: string; pos?: string; priority?: boolean; mask?: "up" | "left" | "right"; par?: boolean }) {
+export function Photo({ src, alt, sizes, className = "", pos, priority }: { src: string; alt: string; sizes: string; className?: string; pos?: string; priority?: boolean }) {
   return (
-    <div className={`relative overflow-hidden ${className}`} data-mask={mask} data-par={par || undefined}>
+    <div className={`relative overflow-hidden ${className}`}>
       <Image src={src} alt={alt} fill sizes={sizes} quality={priority ? 60 : 72} preload={priority} fetchPriority={priority ? "high" : undefined} className="object-cover" style={{ objectPosition: pos }} />
     </div>
   );
@@ -69,7 +69,7 @@ export function FinalCta({ lines = ["Let's get your project", "on the ground."],
           </div>
           <a href={SMS_ESTIMATE} data-ev="Text" className="tlink mt-5 self-start">Or text Gage</a>
         </div>
-        <Photo src={photo} alt={alt} sizes="(min-width:1024px) 42vw, 100vw" pos={pos} mask="left" className="after:absolute after:inset-0 after:bg-gradient-to-r after:from-petrol/90 after:via-petrol/30 after:via-35% after:to-transparent after:to-60% max-lg:after:hidden h-[62vw] max-h-[460px] lg:col-span-5 lg:h-auto lg:max-h-none lg:min-h-[640px]" />
+        <Photo src={photo} alt={alt} sizes="(min-width:1024px) 42vw, 100vw" pos={pos} className="after:absolute after:inset-0 after:bg-gradient-to-r after:from-petrol/90 after:via-petrol/30 after:via-35% after:to-transparent after:to-60% max-lg:after:hidden h-[62vw] max-h-[460px] lg:col-span-5 lg:h-auto lg:max-h-none lg:min-h-[640px]" />
       </div>
     </section>
   );
