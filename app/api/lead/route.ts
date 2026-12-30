@@ -16,9 +16,10 @@ function tooMany(ip: string) {
   return recent.length > 6;
 }
 
-const testMode = () =>
+// Preview addresses never send, even if Vercel's environment name isn't available.
+const testMode = (req: Request) =>
   process.env.LEAD_TEST_MODE === "1" ||
-  (process.env.VERCEL_ENV === "preview" && process.env.LEAD_SEND_FROM_PREVIEW !== "1");
+  ((process.env.VERCEL_ENV === "preview" || (req.headers.get("host") ?? "").endsWith(".vercel.app")) && process.env.LEAD_SEND_FROM_PREVIEW !== "1");
 
 async function send(body: object) {
   return fetch("https://api.resend.com/emails", {
@@ -91,7 +92,7 @@ export async function POST(req: Request) {
   const email = clip(d.email, 120);
   if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) body.reply_to = email;
 
-  if (testMode()) return json({ ok: true, test: true });
+  if (testMode(req)) return json({ ok: true, test: true });
   if (!process.env.RESEND_API_KEY || !process.env.LEAD_FROM) {
     console.error("Lead email is not configured");
     return json({ ok: false }, 503);
