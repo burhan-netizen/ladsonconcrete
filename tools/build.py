@@ -5,7 +5,7 @@ from services import S
 from reviews_page import GROUPS,REPEAT,FIRST
 from towns import T as TOWNS
 from guides import G
-os.chdir('..'); idx=open('index.html').read(); B='https://www.ladsonconcretefl.com'; D='2026-12-30'
+os.chdir('..'); idx=open('tools/site_source.html').read(); B='https://www.ladsonconcretefl.com'; D='2026-12-30'
 e=lambda s:html.escape(s,quote=True).replace('&#x27;',"'")
 css=re.search(r'<style>(.*?)</style>',idx,re.S).group(1).replace('url(assets/','url(/assets/')
 open('assets/site.css','w').write(css.strip()+open('tools/page.css').read())
