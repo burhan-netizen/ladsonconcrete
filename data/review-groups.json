@@ -1,0 +1,64 @@
+{
+ "groups": [
+  {
+   "title": "Driveways and extensions",
+   "text": "Extra parking, wider drives and work that ties into what's already there.",
+   "service": "driveway-extensions",
+   "cta": "See driveway extensions",
+   "photo": "/assets/work/side-drive-widening.webp",
+   "alt": "Concrete strip added along a driveway",
+   "names": [
+    "Carrigen Williams",
+    "Memories Jeannette"
+   ]
+  },
+  {
+   "title": "Back patios",
+   "text": "New patios and extensions off the back of the house.",
+   "service": "concrete-patios",
+   "cta": "See concrete patios",
+   "photo": "/assets/work/back-patio-extension-brick-home.webp",
+   "alt": "Back patio extension at a brick home",
+   "names": [
+    "Elicia Curry",
+    "Forrest BARRERA"
+   ]
+  },
+  {
+   "title": "Garages, shops and barns",
+   "text": "Aprons that drain the right way, shop floors and pole barn slabs.",
+   "service": "pole-barn-shop-slabs",
+   "cta": "See barn and shop slabs",
+   "photo": "/assets/work/large-pole-barn-pavilion-slab.webp",
+   "alt": "Slab under a large pole barn",
+   "names": [
+    "Carolyn",
+    "Kevin Messina"
+   ]
+  },
+  {
+   "title": "Concrete pads",
+   "text": "Pads for backyards, sheds, equipment and parking.",
+   "service": "rv-parking-pads",
+   "cta": "See concrete pads",
+   "photo": "/assets/work/yard-slab-extension.webp",
+   "alt": "Large concrete pad in a yard",
+   "names": [
+    "brendan means",
+    "Thomas Curtin"
+   ]
+  }
+ ],
+ "repeat": [
+  "Deborah Watts",
+  "Taylor Hawkins",
+  "James sampson",
+  "Easton Brantley"
+ ],
+ "first": [
+  "Justin Curry",
+  "James Hadden",
+  "NDLC Jenna",
+  "Shaye Sawyer"
+ ]
+}

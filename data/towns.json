@@ -1,0 +1,1037 @@
+[
+ {
+  "slug": "bryceville-fl",
+  "name": "Bryceville",
+  "county": "Nassau County",
+  "blurb": "Home base. Long rural drives, barn floors and shop slabs.",
+  "title": "Concrete Contractor in Bryceville, FL | Ladson Concrete",
+  "desc": "Ladson Concrete is based in Bryceville, FL. Driveways, barn and shop slabs, patios and tractor work from a local owner. Free estimate: (904) 631-5038.",
+  "sub": "This is home base. Gage Ladson runs the company from Bryceville, so for you the concrete guy is a neighbor.",
+  "intro": [
+   "Bryceville is spread out. Houses sit well back from the road, there's often a barn or a shop behind them, and the ground can be soft after a week of rain. Concrete out here has to handle trucks, trailers and tractors as well as the family car.",
+   "Because we're based here, getting to you for an estimate or a second look is easy. We also have the tractor, so clearing brush and spreading dirt can be part of the same job as the pour."
+  ],
+  "near": [
+   "callahan-fl",
+   "baldwin-fl",
+   "macclenny-fl"
+  ],
+  "h1": "Concrete contractor in Bryceville, FL",
+  "h2": "Your concrete contractor lives out here too",
+  "hero": {
+   "src": "/assets/work/gated-entrance-driveway-sunset.webp",
+   "alt": "Concrete drive through a gated entrance"
+  },
+  "jobs": [
+   {
+    "t": "Long driveways and gate entrances",
+    "d": "From the road to the house, or only the part that turns to mud.",
+    "href": "/concrete-driveways"
+   },
+   {
+    "t": "Pole barn and shop floors",
+    "d": "Slabs for new or existing barns, planned around what you'll park or run in there.",
+    "href": "/pole-barn-shop-slabs"
+   },
+   {
+    "t": "Bush hogging and site prep",
+    "d": "Overgrown corner, a pile of dirt to spread or a pad to get ready.",
+    "href": "/tractor-work"
+   },
+   {
+    "t": "RV, boat and equipment pads",
+    "d": "Solid parking so the camper and trailer stop sinking.",
+    "href": "/rv-parking-pads"
+   }
+  ],
+  "permitTitle": "Driveway permits in Bryceville",
+  "permits": [
+   {
+    "t": "It's a county job",
+    "d": "Bryceville isn't an incorporated town, so driveway permits come from Nassau County's office in Yulee."
+   },
+   {
+    "t": "6 inches where it meets the road",
+    "d": "The county asks for at least 6 inches of reinforced 3,000 psi concrete on the part that connects to a public road."
+   },
+   {
+    "t": "The ditch matters",
+    "d": "If there's a roadside ditch, the county decides the pipe size and depth. Some lots can use a swale if the county approves it."
+   }
+  ],
+  "source": {
+   "url": "https://www.nassaucountyfl.com/FAQ.asp?TID=15",
+   "label": "Nassau County driveway permit FAQ"
+  },
+  "gallery": [
+   {
+    "src": "/assets/work/long-driveway-fenced-lot.webp",
+    "alt": "Long driveway, fenced lot"
+   },
+   {
+    "src": "/assets/work/large-pole-barn-pavilion-slab.webp",
+    "alt": "Slab under a large pole barn"
+   },
+   {
+    "src": "/assets/work/pole-barn-slab.webp",
+    "alt": "Pole barn on a grass lot"
+   },
+   {
+    "src": "/assets/work/wooded-lot-slab.webp",
+    "alt": "Slab on a cleared, wooded lot"
+   },
+   {
+    "src": "/assets/work/shed-slab-open-field.webp",
+    "alt": "Open field with a finished slab"
+   },
+   {
+    "src": "/assets/work/equipment-barn-floor.webp",
+    "alt": "Concrete floor poured under a new equipment barn"
+   }
+  ],
+  "localPhoto": false,
+  "reviews": [
+   "Kevin Messina",
+   "Deborah Watts",
+   "Taylor Hawkins"
+  ],
+  "faq": [
+   {
+    "q": "Are you really based in Bryceville?",
+    "a": "Yes. Gage runs Ladson Concrete from Bryceville and works out from here across Nassau, Duval, Baker and Clay counties."
+   },
+   {
+    "q": "Can you pour only part of a long driveway?",
+    "a": "Yes. Plenty of rural drives don't need concrete the whole way. You could do the entrance and the area by the house and leave the middle as gravel. Gage can price it both ways."
+   },
+   {
+    "q": "Can you clear the spot before you pour?",
+    "a": "Yes. We do bush hogging, brush removal and dirt spreading with our own tractor, so you don't need a second crew for basic prep."
+   },
+   {
+    "q": "How thick should a barn floor be?",
+    "a": "It depends on what goes in it. A floor for storage is different from one for a tractor or a lift. Tell Gage the heaviest thing you'll put in there and he'll plan the slab for it."
+   }
+  ]
+ },
+ {
+  "slug": "callahan-fl",
+  "name": "Callahan",
+  "county": "Nassau County",
+  "blurb": "About 15 minutes up US-301. See the front steps we poured here.",
+  "title": "Concrete Contractor in Callahan, FL | Ladson Concrete",
+  "desc": "Concrete driveways, front steps, patios and slabs in Callahan, FL. See work we've done in town. Based 15 minutes away. Free estimate: (904) 631-5038.",
+  "sub": "Driveways, steps, patios and slabs, poured by a crew based about 15 minutes down US-301. The front steps in the photo are a Callahan job.",
+  "intro": [
+   "The wide front steps at the top of this page were poured in Callahan, and so was the new home driveway in the photos below. Both are our own jobs, shot on site.",
+   "Callahan has in-town streets with short drives, and it has acreage a few minutes out where the drive runs a few hundred feet. We work on both. Gage comes out, measures and gives you a written price for your lot."
+  ],
+  "near": [
+   "hilliard-fl",
+   "bryceville-fl",
+   "yulee-fl"
+  ],
+  "h1": "Concrete contractor in Callahan, FL",
+  "h2": "We've poured here, and here's the proof",
+  "hero": {
+   "src": "/assets/steps-callahan.webp",
+   "alt": "Front steps poured in Callahan, FL"
+  },
+  "jobs": [
+   {
+    "t": "New home driveways",
+    "d": "For builds that finished without a proper drive, sized for how many cars you really have.",
+    "href": "/concrete-driveways"
+   },
+   {
+    "t": "Front steps and entries",
+    "d": "Wide poured steps in place of a shaky or undersized set, like the ones we did here.",
+    "href": "/concrete-steps"
+   },
+   {
+    "t": "Back patios",
+    "d": "A bigger slab off the back door, or an add-on to the one the builder left you.",
+    "href": "/concrete-patios"
+   },
+   {
+    "t": "Slabs for shops and sheds",
+    "d": "A flat, solid base for a workshop, metal building or shed.",
+    "href": "/concrete-slabs"
+   }
+  ],
+  "permitTitle": "Town or county? It changes the permit",
+  "permits": [
+   {
+    "t": "Inside town limits",
+    "d": "The Town of Callahan handles its own building and zoning permits. The town says some can take up to 48 hours."
+   },
+   {
+    "t": "Outside town limits",
+    "d": "A Callahan mailing address can still be out in the county. There, driveway permits come from Nassau County."
+   },
+   {
+    "t": "Where the drive meets a county road",
+    "d": "Nassau County asks for at least 6 inches of reinforced concrete on that connection."
+   }
+  ],
+  "source": {
+   "url": "https://www.townofcallahan-fl.gov/zoning-permits/",
+   "label": "Town of Callahan permits page"
+  },
+  "gallery": [
+   {
+    "src": "/assets/work/new-home-driveway-callahan.webp",
+    "alt": "New home driveway in Callahan, FL"
+   },
+   {
+    "src": "/assets/work/curb-apron-driveway.webp",
+    "alt": "Driveway poured from curb to garage"
+   },
+   {
+    "src": "/assets/work/driveway-extension-curbside.webp",
+    "alt": "Driveway extension poured at the curb"
+   },
+   {
+    "src": "/assets/work/back-patio-slab.webp",
+    "alt": "Patio slab off the back door"
+   },
+   {
+    "src": "/assets/work/steel-shop-apron.webp",
+    "alt": "Long apron along a steel shop"
+   },
+   {
+    "src": "/assets/work/porch-patio-addition.webp",
+    "alt": "Patio poured beside a porch"
+   }
+  ],
+  "localPhoto": true,
+  "reviews": [
+   "Carrigen Williams",
+   "James Hadden",
+   "Easton Brantley"
+  ],
+  "faq": [
+   {
+    "q": "Have you done work in Callahan before?",
+    "a": "Yes. The front steps and the new home driveway pictured on this page are both Callahan jobs."
+   },
+   {
+    "q": "How do I know if I'm inside the town limits?",
+    "a": "Your mailing address won't tell you, because Callahan addresses reach well into the county. The town office or the Nassau County property records can confirm it."
+   },
+   {
+    "q": "Can you replace old front steps?",
+    "a": "Yes. We can take out the old set and pour wide, solid steps that fit the door and the walkway. Handrails depend on the height, and Gage will go over that with you."
+   },
+   {
+    "q": "How soon can you come out?",
+    "a": "We're about 15 minutes away, so estimates here are easy to fit in. Call or text Gage for the next opening."
+   }
+  ]
+ },
+ {
+  "slug": "hilliard-fl",
+  "name": "Hilliard",
+  "county": "Nassau County",
+  "blurb": "North of Callahan on US-1. Farm lanes, culvert entrances, barn slabs.",
+  "title": "Concrete Contractor in Hilliard, FL | Ladson Concrete",
+  "desc": "Concrete driveways, barn slabs, patios and walkways in Hilliard, FL, from a Nassau County owner-operator. Free on-site estimate: (904) 631-5038.",
+  "sub": "Driveways, barn floors, patios and walkways for homes and farms around Hilliard, from an owner-run crew in the same county.",
+  "intro": [
+   "Up at the north end of Nassau County, a lot of properties have more going on than a house and a garage. There's a carport, a workshop, a horse barn or a second drive for the trailer. Each one needs a slab that suits its job.",
+   "We plan those pieces together. If you know you'll want a shed pad next year, tell Gage now. Getting the levels and drainage right for both is simpler than fixing it later."
+  ],
+  "near": [
+   "callahan-fl",
+   "yulee-fl",
+   "bryceville-fl"
+  ],
+  "h1": "Concrete contractor in Hilliard, FL",
+  "h2": "Concrete for homes with some land around them",
+  "hero": {
+   "src": "/assets/work/curved-driveway-carport.webp",
+   "alt": "Curved driveway up to a carport"
+  },
+  "jobs": [
+   {
+    "t": "Carport and shed pads",
+    "d": "A clean pad under the carport, or a base for a new shed or metal building.",
+    "href": "/rv-parking-pads"
+   },
+   {
+    "t": "Barn and equipment floors",
+    "d": "Swap dirt and gravel for a floor you can sweep and roll a jack across.",
+    "href": "/pole-barn-shop-slabs"
+   },
+   {
+    "t": "Curved and side drives",
+    "d": "A drive that bends around trees, or a connector to the shop out back.",
+    "href": "/concrete-driveways"
+   },
+   {
+    "t": "Walkways to the house",
+    "d": "Get from the truck to the door without crossing wet grass.",
+    "href": "/sidewalks-walkways"
+   }
+  ],
+  "permitTitle": "Who signs off on it in Hilliard",
+  "permits": [
+   {
+    "t": "The town has its own official",
+    "d": "Hilliard's Building Official reviews plans, runs the permit process and inspects the work inside town limits."
+   },
+   {
+    "t": "Outside town, it's Nassau County",
+    "d": "Homes past the town line go through the county for a driveway that connects to a public road."
+   },
+   {
+    "t": "Check the culvert first",
+    "d": "If your drive crosses a ditch, sort out the pipe before the concrete. It sets the height of everything after it."
+   }
+  ],
+  "source": {
+   "url": "https://www.townofhilliard.com/town-hall/page/building-official-permitting",
+   "label": "Town of Hilliard Building Official"
+  },
+  "gallery": [
+   {
+    "src": "/assets/work/wood-carport-slab.webp",
+    "alt": "Concrete slab under a timber carport"
+   },
+   {
+    "src": "/assets/work/equipment-barn-floor.webp",
+    "alt": "Concrete floor poured under a new equipment barn"
+   },
+   {
+    "src": "/assets/work/curved-driveway-connector.webp",
+    "alt": "Curved connector between two drives"
+   },
+   {
+    "src": "/assets/work/garage-walkway.webp",
+    "alt": "Walkway between a garage and shop"
+   },
+   {
+    "src": "/assets/work/slab-under-oaks.webp",
+    "alt": "New concrete slab poured under oak trees"
+   },
+   {
+    "src": "/assets/work/yard-slab-extension.webp",
+    "alt": "Large parking slab in a yard"
+   }
+  ],
+  "localPhoto": false,
+  "reviews": [
+   "brendan means",
+   "Kevin Messina",
+   "James sampson"
+  ],
+  "faq": [
+   {
+    "q": "Do you come out as far as Hilliard?",
+    "a": "Yes. Hilliard is in our service area, just up US-1 from Callahan. The estimate is free here too."
+   },
+   {
+    "q": "Can you pour inside a barn that's already standing?",
+    "a": "In most cases, yes. We need to get the concrete in and have room to finish it, so Gage will check the door height and posts when he visits."
+   },
+   {
+    "q": "What if my driveway crosses a ditch?",
+    "a": "You'll likely need a pipe under it, and the town or county decides what's required. Ask Gage about it at the estimate so the drive is planned at the right height."
+   },
+   {
+    "q": "Can you do more than one slab in a visit?",
+    "a": "Yes. If you need a drive, a pad and a walkway, ask for one price covering all three and separate prices for each, so you can decide."
+   }
+  ]
+ },
+ {
+  "slug": "yulee-fl",
+  "name": "Yulee",
+  "county": "Nassau County",
+  "blurb": "Newer neighborhoods off SR 200. Extensions, patios and HOA rules.",
+  "title": "Concrete Contractor in Yulee, FL | Ladson Concrete",
+  "desc": "Driveway extensions, bigger patios and walkways for Yulee, FL homes. We help you plan around HOA and county rules. Free estimate: (904) 631-5038.",
+  "sub": "Wider driveways, bigger patios and new walkways for Yulee homes, from new subdivisions off State Road 200 to older lots with room to spare.",
+  "intro": [
+   "Yulee keeps growing, and new homes tend to come with the basics: a two-car driveway and a small slab out back. That works until there's a third car, a grill, or a few people over at once.",
+   "We add to what the builder left. A strip beside the drive, a patio that fits a table, a path to the side gate. The new concrete ties in level with the old, and we slope it so water doesn't end up at your neighbor's fence."
+  ],
+  "near": [
+   "fernandina-beach-fl",
+   "callahan-fl",
+   "hilliard-fl"
+  ],
+  "h1": "Concrete contractor in Yulee, FL",
+  "h2": "Your new house came with a patio built for two",
+  "hero": {
+   "src": "/assets/work/driveway-extension-curbside.webp",
+   "alt": "Driveway extension poured at the curb"
+  },
+  "jobs": [
+   {
+    "t": "Driveway widening",
+    "d": "A few extra feet, or a full third space, without touching the drive you have.",
+    "href": "/driveway-extensions"
+   },
+   {
+    "t": "Patio extensions",
+    "d": "Turn the builder's small slab into a patio you'll use.",
+    "href": "/concrete-patios"
+   },
+   {
+    "t": "Stamped patios",
+    "d": "The look of stone or pavers with no weeds between the joints.",
+    "href": "/stamped-concrete"
+   },
+   {
+    "t": "Pool decks",
+    "d": "A solid surface with grip around a new or existing pool.",
+    "href": "/pool-decks"
+   }
+  ],
+  "permitTitle": "Two approvals to think about",
+  "permits": [
+   {
+    "t": "Your HOA",
+    "d": "Many newer neighborhoods want to approve a driveway or patio change first. Ask for the rules on width, finish and setbacks before you book."
+   },
+   {
+    "t": "Nassau County",
+    "d": "Yulee isn't a separate city. Any driveway work in the county right-of-way needs a permit from the office at 96161 Nassau Place, right here in Yulee."
+   },
+   {
+    "t": "A simple sketch helps both",
+    "d": "The county asks for a site plan showing the drive, its width and the distance to the property lines. An HOA will often want the same thing."
+   }
+  ],
+  "source": {
+   "url": "https://www.nassaucountyfl.com/FAQ.asp?TID=15",
+   "label": "Nassau County driveway permit FAQ"
+  },
+  "gallery": [
+   {
+    "src": "/assets/work/driveway-extension-crew.webp",
+    "alt": "Ladson Concrete crew extending a driveway at sunset"
+   },
+   {
+    "src": "/assets/work/back-patio-extension-brick-home.webp",
+    "alt": "New patio concrete tied in to the old slab"
+   },
+   {
+    "src": "/assets/work/townhome-patio-slab.webp",
+    "alt": "Patio slab in a fenced townhome yard"
+   },
+   {
+    "src": "/assets/work/side-drive-widening.webp",
+    "alt": "New concrete poured against an existing drive"
+   },
+   {
+    "src": "/assets/work/pool-deck-two-story-home.webp",
+    "alt": "New concrete pool deck behind a two-story home"
+   },
+   {
+    "src": "/assets/work/curb-apron-driveway.webp",
+    "alt": "Driveway poured from curb to garage"
+   }
+  ],
+  "localPhoto": false,
+  "reviews": [
+   "Forrest BARRERA",
+   "Memories Jeannette",
+   "B Lewin"
+  ],
+  "faq": [
+   {
+    "q": "Can you help with my HOA request?",
+    "a": "Gage can give you the size, location and finish in writing, which is usually what an HOA form asks for. You send the form in, since it has to come from the homeowner."
+   },
+   {
+    "q": "Will an extension match the builder's driveway?",
+    "a": "The height and texture will. The color will look lighter at first, because new concrete always does, and it evens out with time."
+   },
+   {
+    "q": "How long does a patio extension take?",
+    "a": "It depends on size, access and weather. Gage will give you a schedule with the price, including when you can walk on it and put furniture back."
+   },
+   {
+    "q": "Can you get to a fenced backyard?",
+    "a": "Usually, yes. Gage will check the gate and side yard when he measures, and he'll tell you if a fence panel has to come out for a day."
+   }
+  ]
+ },
+ {
+  "slug": "fernandina-beach-fl",
+  "name": "Fernandina Beach",
+  "county": "Nassau County",
+  "blurb": "Amelia Island homes. The city limits how much of a lot you can pave.",
+  "title": "Concrete Contractor in Fernandina Beach, FL | Ladson",
+  "desc": "Concrete patios, walkways, pool decks and driveways in Fernandina Beach, FL, planned around the city's lot coverage rules. Free estimate: (904) 631-5038.",
+  "sub": "Patios, walkways, pool decks and driveways for island homes, planned around the city's paving limits before anyone mixes concrete.",
+  "intro": [
+   "Lots on Amelia Island are often smaller, shaded by big oaks and close to the neighbors. The ground is sandy, so it drains well but has to be packed properly before a slab goes on it.",
+   "The city also limits how much of a residential lot can be covered by hard surfaces. That includes your roof and driveway, so a new patio might need to be a little smaller, or some old concrete might need to come out. It's better to know that on day one."
+  ],
+  "near": [
+   "yulee-fl",
+   "callahan-fl",
+   "hilliard-fl"
+  ],
+  "h1": "Concrete contractor in Fernandina Beach, FL",
+  "h2": "Island lots need a plan before a pour",
+  "hero": {
+   "src": "/assets/work/curved-walkway-live-oaks.webp",
+   "alt": "Curved front walkway under live oaks"
+  },
+  "jobs": [
+   {
+    "t": "Walkways under the oaks",
+    "d": "Curved paths that work around roots and lead people to the right door.",
+    "href": "/sidewalks-walkways"
+   },
+   {
+    "t": "Pool decks",
+    "d": "A surface with grip for wet feet, sloped so water runs off it.",
+    "href": "/pool-decks"
+   },
+   {
+    "t": "Stamped patios",
+    "d": "A stone or slate look that suits an older or coastal-style home.",
+    "href": "/stamped-concrete"
+   },
+   {
+    "t": "Driveway replacement",
+    "d": "Take out the cracked one and pour a drive that fits the lot.",
+    "href": "/concrete-driveways"
+   }
+  ],
+  "permitTitle": "What the City of Fernandina Beach asks for",
+  "permits": [
+   {
+    "t": "Over 150 sq ft needs a permit",
+    "d": "On residential lots, the city's code requires a permit for concrete or asphalt covering more than 150 square feet. A 10 by 15 foot patio is right at that line."
+   },
+   {
+    "t": "There's a coverage limit",
+    "d": "Many residential zones cap hard surfaces at 60% of the lot. Some districts have their own rules, so check yours with the city."
+   },
+   {
+    "t": "Off the city map, different office",
+    "d": "Some Fernandina Beach addresses are outside city limits. Those go through Nassau County."
+   }
+  ],
+  "source": {
+   "url": "https://www.fbfl.us/DocumentCenter/View/16367/CHAPTER-4_August-2025?bidId=",
+   "label": "Fernandina Beach code, Chapter 4 (August 2025)"
+  },
+  "gallery": [
+   {
+    "src": "/assets/work/pool-deck-farmhouse.webp",
+    "alt": "Pool deck at a white farmhouse"
+   },
+   {
+    "src": "/assets/work/stamped-red-patio.webp",
+    "alt": "Stamped patio after sealing"
+   },
+   {
+    "src": "/assets/work/covered-porch-patio-extension.webp",
+    "alt": "Patio space off a covered porch"
+   },
+   {
+    "src": "/assets/work/shaded-driveway-replacement.webp",
+    "alt": "New concrete driveway section at the street under shade trees"
+   },
+   {
+    "src": "/assets/work/driveway-apron-cottage.webp",
+    "alt": "Parking pad by the street"
+   },
+   {
+    "src": "/assets/work/screen-porch-side-slab.webp",
+    "alt": "Slab at the side of a screen porch"
+   }
+  ],
+  "localPhoto": false,
+  "reviews": [
+   "Elicia Curry",
+   "Memories Jeannette",
+   "James Hadden"
+  ],
+  "faq": [
+   {
+    "q": "Do I need a permit for a patio in Fernandina Beach?",
+    "a": "If it's more than 150 square feet on a residential lot inside the city, the city's code says yes. Smaller patios can still have to follow setback and coverage rules, so call the city if you're close."
+   },
+   {
+    "q": "How do I work out my lot coverage?",
+    "a": "Add up the roof, driveway, patios, walkways and pool, then divide by the size of the lot. The city counts water as a hard surface too. Your survey usually has most of the numbers."
+   },
+   {
+    "q": "Will the slab hurt my oak tree?",
+    "a": "Cutting big roots can. We can curve a path around them or move the edge of a patio. Large trees may also be protected, so check with the city before any roots are cut."
+   },
+   {
+    "q": "Do you travel out to Amelia Island?",
+    "a": "Yes. It's just under an hour from our base, so we plan island jobs carefully to get the most out of each day there."
+   }
+  ]
+ },
+ {
+  "slug": "baldwin-fl",
+  "name": "Baldwin",
+  "county": "Duval County",
+  "blurb": "About 7 minutes from us. The closest town we serve.",
+  "title": "Concrete Contractor in Baldwin, FL | Ladson Concrete",
+  "desc": "Concrete driveways, slabs, sidewalks and commercial pads in Baldwin, FL. Our crew is based about 7 minutes away. Free estimate: (904) 631-5038.",
+  "sub": "We're about 7 minutes away on US-301. Driveways, slabs, sidewalks and commercial pads for homes and businesses in Baldwin.",
+  "intro": [
+   "Baldwin is the nearest town to our base in Bryceville, about 6 miles away on US-301. Smaller jobs that aren't worth a long haul for a Jacksonville company can make sense for us here.",
+   "It's also a truck town, with US-301, US-90 and I-10 all close by. Yards and shops take heavy loads, and thin concrete doesn't last under them. We plan the thickness and joints around what will drive on it."
+  ],
+  "near": [
+   "bryceville-fl",
+   "macclenny-fl",
+   "middleburg-fl"
+  ],
+  "h1": "Concrete contractor in Baldwin, FL",
+  "h2": "Close enough to swing by",
+  "hero": {
+   "src": "/assets/work/driveway-replacement-ranch.webp",
+   "alt": "Driveway replacement at a ranch home"
+  },
+  "jobs": [
+   {
+    "t": "Driveway replacement",
+    "d": "Break out the old cracked drive, fix the grade and pour a new one.",
+    "href": "/concrete-driveways"
+   },
+   {
+    "t": "Commercial pads and drives",
+    "d": "Loading areas, roll-up door pads and parking for shops and yards.",
+    "href": "/commercial-concrete"
+   },
+   {
+    "t": "Repair and leveling",
+    "d": "Cracked or sunken slab? Gage will tell you if it's worth saving.",
+    "href": "/concrete-repair"
+   },
+   {
+    "t": "Garage and shed slabs",
+    "d": "A solid base for a garage, shed or add-on.",
+    "href": "/concrete-slabs"
+   }
+  ],
+  "permitTitle": "Baldwin runs its own permits",
+  "permits": [
+   {
+    "t": "Apply with the town",
+    "d": "Baldwin sits inside Duval County, but the town has its own building permit application."
+   },
+   {
+    "t": "Just outside the town line",
+    "d": "There, it's the City of Jacksonville. Work in a city road or right-of-way needs a Jacksonville right-of-way permit."
+   },
+   {
+    "t": "On a state road",
+    "d": "Highways such as US-301 and US-90 are generally a state matter, so a new entrance there can mean dealing with FDOT."
+   }
+  ],
+  "source": {
+   "url": "https://baldwinfl.govoffice2.com/index.asp?SEC=989BD37A-6DA4-49F8-A566-4D52BFF1E945",
+   "label": "Town of Baldwin forms"
+  },
+  "gallery": [
+   {
+    "src": "/assets/work/roll-up-door-pad.webp",
+    "alt": "Pad at a roll-up door"
+   },
+   {
+    "src": "/assets/work/commercial-drive-roll-up-door.webp",
+    "alt": "Drive up to a commercial roll-up door"
+   },
+   {
+    "src": "/assets/work/broom-finish-driveway.webp",
+    "alt": "Broom finish on a new driveway"
+   },
+   {
+    "src": "/assets/work/garage-apron-wooded-lot.webp",
+    "alt": "Pad in front of a detached garage"
+   },
+   {
+    "src": "/assets/work/commercial-sidewalk-warehouse.webp",
+    "alt": "Sidewalk along a warehouse wall"
+   },
+   {
+    "src": "/assets/work/house-pad-slab.webp",
+    "alt": "Cleared lot with a new slab"
+   }
+  ],
+  "localPhoto": false,
+  "reviews": [
+   "Carolyn",
+   "Thomas Curtin",
+   "Taylor Hawkins"
+  ],
+  "faq": [
+   {
+    "q": "Will you come out for a small job in Baldwin?",
+    "a": "Yes, ask. We're about 7 minutes away, so a short walkway or a single pad is easier for us to fit in here than for a crew crossing town."
+   },
+   {
+    "q": "Can you pour a pad that trucks will use?",
+    "a": "Yes. Tell Gage what kind of trucks and how often. Heavy traffic needs a thicker slab, a well-packed base and joints in the right places."
+   },
+   {
+    "q": "Is Baldwin part of Jacksonville for permits?",
+    "a": "Not for building permits. Baldwin has its own application, even though it's in Duval County. If you're outside the town line, Jacksonville's rules apply."
+   },
+   {
+    "q": "Can you fix my slab without replacing it?",
+    "a": "Sometimes. It depends on why it cracked or sank. Gage will look at it and tell you if a repair will hold up or if you'd be wasting money."
+   }
+  ]
+ },
+ {
+  "slug": "macclenny-fl",
+  "name": "Macclenny",
+  "county": "Baker County",
+  "blurb": "About 17 minutes west. Driveways and culverts need a city permit.",
+  "title": "Concrete Contractor in Macclenny, FL | Ladson Concrete",
+  "desc": "Concrete driveways, barn slabs, patios and tractor work in Macclenny, FL and Baker County. About 17 minutes away. Free estimate: (904) 631-5038.",
+  "sub": "Driveways, shop slabs, patios and site prep for Macclenny and the rest of Baker County, from a crew about 17 minutes east.",
+  "intro": [
+   "You don't have to wait on a Jacksonville company to make the drive out I-10. We're based just over the county line in Bryceville, about 17 minutes away.",
+   "Out here a pour often starts with a tractor. The spot has to be cleared, dirt has to be moved and the pad has to be shaped so water leaves it. We do that part ourselves, then form and pour on ground we prepped."
+  ],
+  "near": [
+   "baldwin-fl",
+   "bryceville-fl",
+   "middleburg-fl"
+  ],
+  "h1": "Concrete contractor in Macclenny, FL",
+  "h2": "Baker County jobs, from the dirt up",
+  "hero": {
+   "src": "/assets/work/new-build-driveway-farmhouse.webp",
+   "alt": "New driveway at a white farmhouse"
+  },
+  "jobs": [
+   {
+    "t": "New driveways and entrances",
+    "d": "Replace the ruts and washouts with a drive that lasts.",
+    "href": "/concrete-driveways"
+   },
+   {
+    "t": "Tractor work and site prep",
+    "d": "Bush hogging, brush removal and spreading dirt before the pour.",
+    "href": "/tractor-work"
+   },
+   {
+    "t": "Shop and metal building slabs",
+    "d": "Give the building company a flat, square slab to stand it on.",
+    "href": "/pole-barn-shop-slabs"
+   },
+   {
+    "t": "Porch and patio slabs",
+    "d": "A clean, level space off the back door or beside the porch.",
+    "href": "/concrete-patios"
+   }
+  ],
+  "permitTitle": "Permits in Macclenny",
+  "permits": [
+   {
+    "t": "Driveways are on the city's list",
+    "d": "The City of Macclenny lists driveways and culverts among the things that need a permit inside city limits."
+   },
+   {
+    "t": "18-inch culverts or bigger",
+    "d": "If your drive crosses a ditch in the city, the minimum culvert diameter is 18 inches."
+   },
+   {
+    "t": "Outside the city",
+    "d": "Properties in Glen St. Mary, Sanderson and the rest of the county should check with Baker County Community Development or their own town first."
+   }
+  ],
+  "source": {
+   "url": "https://macclenny.webpropsites.com/building-zoning/",
+   "label": "City of Macclenny Building Department"
+  },
+  "gallery": [
+   {
+    "src": "/assets/work/house-pad-slab.webp",
+    "alt": "Cleared lot with a new slab"
+   },
+   {
+    "src": "/assets/work/large-pole-barn-pavilion-slab.webp",
+    "alt": "Slab under a large pole barn"
+   },
+   {
+    "src": "/assets/work/tractor-truck-trailer.webp",
+    "alt": "Ladson Concrete truck towing a tractor on a trailer"
+   },
+   {
+    "src": "/assets/work/wide-driveway-two-garages.webp",
+    "alt": "Wide driveway serving two garages"
+   },
+   {
+    "src": "/assets/work/shed-slab-open-field.webp",
+    "alt": "Open field with a finished slab"
+   },
+   {
+    "src": "/assets/work/porch-patio-addition.webp",
+    "alt": "Patio poured beside a porch"
+   }
+  ],
+  "localPhoto": false,
+  "reviews": [
+   "Kevin Messina",
+   "brendan means",
+   "Deborah Watts"
+  ],
+  "faq": [
+   {
+    "q": "Do I need a permit for a driveway in Macclenny?",
+    "a": "Inside city limits, yes. The city lists both driveways and culverts as work that needs a permit. The Building Department's number is 904-259-7529."
+   },
+   {
+    "q": "Do you work in Glen St. Mary and Sanderson too?",
+    "a": "Yes, we work across Baker County. Send Gage the address and he'll tell you when he can come out."
+   },
+   {
+    "q": "Can you prep the site and pour the slab?",
+    "a": "Yes. One crew clears, grades, forms and pours, so there's nobody to blame but us if the pad isn't right."
+   },
+   {
+    "q": "What does my metal building company need from the slab?",
+    "a": "They'll give you a drawing with the size, thickness and anchor details. Send it to Gage before the estimate and he'll price the slab from it."
+   }
+  ]
+ },
+ {
+  "slug": "orange-park-fl",
+  "name": "Orange Park",
+  "county": "Clay County",
+  "blurb": "Older homes, big trees and driveways due for replacement.",
+  "title": "Concrete Contractor in Orange Park, FL | Ladson Concrete",
+  "desc": "Driveway replacement, patios, walkways and concrete repair in Orange Park, FL. Owner on every job. Free on-site estimate: (904) 631-5038.",
+  "sub": "Driveway replacement, patios, walkways and repair for Orange Park homes, with the owner on the job from first call to cleanup.",
+  "intro": [
+   "Orange Park has plenty of established streets where the trees are huge and the driveways are as old as the houses. Roots lift the slab, water sits in the low spots, and after a while the front of the house looks tired.",
+   "Some of those drives can be repaired. Some can't. Gage will look at what caused the damage first, because pouring new concrete over the same root or the same soft spot only buys you a few years."
+  ],
+  "near": [
+   "middleburg-fl",
+   "baldwin-fl",
+   "bryceville-fl"
+  ],
+  "h1": "Concrete contractor in Orange Park, FL",
+  "h2": "Old driveway, big trees, new concrete",
+  "hero": {
+   "src": "/assets/work/shaded-driveway-replacement.webp",
+   "alt": "Driveway replacement under shade trees"
+  },
+  "jobs": [
+   {
+    "t": "Driveway replacement",
+    "d": "Tear-out, haul-off, a corrected base and a new drive.",
+    "href": "/concrete-driveways"
+   },
+   {
+    "t": "Repair and leveling",
+    "d": "For cracks, uneven sections and worn surfaces that don't need a full replacement.",
+    "href": "/concrete-repair"
+   },
+   {
+    "t": "Front walks",
+    "d": "Swap a narrow or lifted path for one that's wide enough and even.",
+    "href": "/sidewalks-walkways"
+   },
+   {
+    "t": "Backyard patios",
+    "d": "More usable space off the back of an older home.",
+    "href": "/concrete-patios"
+   }
+  ],
+  "permitTitle": "Check which side of the line you're on",
+  "permits": [
+   {
+    "t": "Inside the Town of Orange Park",
+    "d": "The town has its own Building Division. Its Economic and Community Development staff can tell you what your job needs: (904) 264-2635."
+   },
+   {
+    "t": "Orange Park address, county rules",
+    "d": "Many Orange Park addresses are outside the town. There, Clay County requires a permit to replace or repair a driveway in the county right-of-way."
+   },
+   {
+    "t": "Taking out a tree?",
+    "d": "The town has a separate residential tree removal application. Sort that out before the driveway goes in."
+   }
+  ],
+  "source": {
+   "url": "https://www.townoforangepark.com/p/business/building-inspections--permitting",
+   "label": "Town of Orange Park Building Division"
+  },
+  "gallery": [
+   {
+    "src": "/assets/work/curved-driveway-brick-ranch.webp",
+    "alt": "Curved drive at a brick ranch home"
+   },
+   {
+    "src": "/assets/work/broom-finish-driveway.webp",
+    "alt": "Broom finish on a new driveway"
+   },
+   {
+    "src": "/assets/work/back-patio-extension-brick-home.webp",
+    "alt": "New patio concrete tied in to the old slab"
+   },
+   {
+    "src": "/assets/work/curved-walkway-live-oaks.webp",
+    "alt": "Walkway up to a front porch"
+   },
+   {
+    "src": "/assets/work/side-drive-widening.webp",
+    "alt": "New concrete poured against an existing drive"
+   },
+   {
+    "src": "/assets/work/covered-porch-patio-extension.webp",
+    "alt": "Patio space off a covered porch"
+   }
+  ],
+  "localPhoto": false,
+  "reviews": [
+   "James Hadden",
+   "Carrigen Williams",
+   "James sampson"
+  ],
+  "faq": [
+   {
+    "q": "Tree roots cracked my driveway. What now?",
+    "a": "Gage will look at which roots are doing it. Sometimes they can be cut, sometimes the drive should be moved or curved, and sometimes a tree expert should look first so the tree stays safe."
+   },
+   {
+    "q": "Should I repair or replace?",
+    "a": "If the slab is mostly sound with one or two bad spots, a repair can make sense. If it's cracked all over or has sunk in several places, replacement usually costs less in the long run."
+   },
+   {
+    "q": "Do you haul away the old concrete?",
+    "a": "Yes. Breaking it out and hauling it off is part of a replacement job."
+   },
+   {
+    "q": "How far are you from Orange Park?",
+    "a": "About half an hour from our base in Bryceville. Estimates are free and done in person."
+   }
+  ]
+ },
+ {
+  "slug": "middleburg-fl",
+  "name": "Middleburg",
+  "county": "Clay County",
+  "blurb": "Acreage and creek-side lots. What Clay County charges for a permit.",
+  "title": "Concrete Contractor in Middleburg, FL | Ladson Concrete",
+  "desc": "Concrete driveways, RV pads, shop slabs and patios in Middleburg, FL. Drainage planned first. Free on-site estimate: (904) 631-5038.",
+  "sub": "Driveways, RV and boat pads, shop slabs and patios for Middleburg homes, with drainage sorted out before the concrete arrives.",
+  "intro": [
+   "Anyone who has lived near Black Creek knows how much water can move through Middleburg. Even well away from the creek, a flat lot can hold rain for days. A slab in the wrong place makes that worse.",
+   "So we start with where the water goes. Gage checks the low spots and the way the yard falls, then sets the height and slope of the slab to suit. That matters as much for an RV pad as it does for a driveway."
+  ],
+  "near": [
+   "orange-park-fl",
+   "baldwin-fl",
+   "macclenny-fl"
+  ],
+  "h1": "Concrete contractor in Middleburg, FL",
+  "h2": "Think about the water before the concrete",
+  "hero": {
+   "src": "/assets/work/long-driveway-fenced-lot.webp",
+   "alt": "Long concrete driveway beside a fenced lot"
+  },
+  "jobs": [
+   {
+    "t": "RV and boat pads",
+    "d": "Off the grass, out of the mud and strong enough for the weight.",
+    "href": "/rv-parking-pads"
+   },
+   {
+    "t": "Driveways on bigger lots",
+    "d": "Long drives, turnarounds and a second drive to the shop.",
+    "href": "/concrete-driveways"
+   },
+   {
+    "t": "Workshop slabs",
+    "d": "A flat floor for a home shop, garage or metal building.",
+    "href": "/pole-barn-shop-slabs"
+   },
+   {
+    "t": "Dirt work before the pour",
+    "d": "Spreading fill, clearing brush and shaping the pad.",
+    "href": "/tractor-work"
+   }
+  ],
+  "permitTitle": "Clay County driveway permits",
+  "permits": [
+   {
+    "t": "New and existing drives count",
+    "d": "Middleburg isn't its own city, so Clay County handles it. Connecting, replacing or repairing a driveway in the county right-of-way needs a permit."
+   },
+   {
+    "t": "What it costs",
+    "d": "In December 2026 the county listed $175 for a new driveway and $150 for a change or upgrade. Check the county page for today's fee."
+   },
+   {
+    "t": "How it works",
+    "d": "You apply online, an inspector reviews it, and work starts after it's issued. The county decides the culvert size and does a final inspection."
+   }
+  ],
+  "source": {
+   "url": "https://www.claycountygov.com/government/planning-and-zoning/applications/driveway-permit",
+   "label": "Clay County driveway permits"
+  },
+  "gallery": [
+   {
+    "src": "/assets/work/wood-carport-slab.webp",
+    "alt": "Concrete slab under a timber carport"
+   },
+   {
+    "src": "/assets/work/garage-apron-wooded-lot.webp",
+    "alt": "Pad in front of a detached garage"
+   },
+   {
+    "src": "/assets/work/slab-under-oaks.webp",
+    "alt": "New concrete slab poured under oak trees"
+   },
+   {
+    "src": "/assets/work/curved-driveway-connector.webp",
+    "alt": "Curved connector between two drives"
+   },
+   {
+    "src": "/assets/work/steel-shop-apron-flag.webp",
+    "alt": "Apron outside a steel shop"
+   },
+   {
+    "src": "/assets/work/yard-slab-extension.webp",
+    "alt": "Large parking slab in a yard"
+   }
+  ],
+  "localPhoto": false,
+  "reviews": [
+   "Thomas Curtin",
+   "brendan means",
+   "Easton Brantley"
+  ],
+  "faq": [
+   {
+    "q": "My yard floods. Can I still pour a slab?",
+    "a": "Often, yes, but it may need to sit higher or have the ground around it reshaped. If the lot is in a flood zone, the county may have its own rules, so ask them before you build."
+   },
+   {
+    "q": "Do I need a permit to add a second driveway?",
+    "a": "Yes. Clay County lists second driveways among the work that needs a permit."
+   },
+   {
+    "q": "How big should an RV pad be?",
+    "a": "Measure the RV with its slide-outs and awning open, then leave room to walk around it. Send Gage the length and weight and he'll suggest a size and thickness."
+   },
+   {
+    "q": "Do you travel to Middleburg?",
+    "a": "Yes. We're about half an hour away on the First Coast Expressway."
+   }
+  ]
+ }
+]

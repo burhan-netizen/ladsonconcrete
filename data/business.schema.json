@@ -1,0 +1,188 @@
+{
+ "@type": "GeneralContractor",
+ "@id": "https://www.ladsonconcretefl.com/#business",
+ "name": "Ladson Concrete",
+ "url": "https://www.ladsonconcretefl.com/",
+ "description": "Owner-run concrete contractor based in Bryceville, FL, pouring driveways, patios, sidewalks, steps, slabs and commercial concrete, plus tractor work across Jacksonville and Northeast Florida. Free on-site estimates.",
+ "logo": "https://www.ladsonconcretefl.com/assets/logo-clear.png",
+ "image": [
+  "https://www.ladsonconcretefl.com/og.jpg",
+  "https://www.ladsonconcretefl.com/assets/hero.webp"
+ ],
+ "telephone": "+1-904-631-5038",
+ "email": "ladsonconcrete@gmail.com",
+ "founder": {
+  "@type": "Person",
+  "name": "Gage Ladson"
+ },
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "7790 Ford Rd",
+  "addressLocality": "Bryceville",
+  "addressRegion": "FL",
+  "postalCode": "32009",
+  "addressCountry": "US"
+ },
+ "hasMap": "https://www.google.com/maps/search/?api=1&query=7790+Ford+Rd+Bryceville+FL+32009",
+ "areaServed": [
+  {
+   "@type": "City",
+   "name": "Jacksonville, FL"
+  },
+  {
+   "@type": "City",
+   "name": "Bryceville, FL"
+  },
+  {
+   "@type": "City",
+   "name": "Callahan, FL"
+  },
+  {
+   "@type": "City",
+   "name": "Hilliard, FL"
+  },
+  {
+   "@type": "City",
+   "name": "Yulee, FL"
+  },
+  {
+   "@type": "City",
+   "name": "Fernandina Beach, FL"
+  },
+  {
+   "@type": "City",
+   "name": "Baldwin, FL"
+  },
+  {
+   "@type": "City",
+   "name": "Macclenny, FL"
+  },
+  {
+   "@type": "City",
+   "name": "Orange Park, FL"
+  },
+  {
+   "@type": "City",
+   "name": "Middleburg, FL"
+  },
+  {
+   "@type": "AdministrativeArea",
+   "name": "Duval County, FL"
+  },
+  {
+   "@type": "AdministrativeArea",
+   "name": "Nassau County, FL"
+  },
+  {
+   "@type": "AdministrativeArea",
+   "name": "Baker County, FL"
+  },
+  {
+   "@type": "AdministrativeArea",
+   "name": "Clay County, FL"
+  }
+ ],
+ "knowsAbout": [
+  "Concrete driveways",
+  "Stamped concrete",
+  "Concrete slabs",
+  "Pole barn slabs",
+  "Commercial concrete",
+  "Concrete sidewalks",
+  "Bush hogging",
+  "Brush removal",
+  "Site preparation"
+ ],
+ "hasOfferCatalog": {
+  "@type": "OfferCatalog",
+  "name": "Concrete services",
+  "itemListElement": [
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Concrete driveways and driveway extensions",
+     "description": "New driveways, replacements, extensions and aprons.",
+     "areaServed": "Jacksonville and Northeast Florida"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Patios, stamped concrete and pool decks",
+     "description": "Back patios, patio extensions, stamped and stained patios and pool decks.",
+     "areaServed": "Jacksonville and Northeast Florida"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Sidewalks and walkways",
+     "description": "Residential walkways and commercial and public sidewalks.",
+     "areaServed": "Jacksonville and Northeast Florida"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Concrete slabs",
+     "description": "Slabs for pole barns, shops, sheds, carports and garages.",
+     "areaServed": "Jacksonville and Northeast Florida"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Concrete steps",
+     "description": "Poured concrete steps and entries.",
+     "areaServed": "Jacksonville and Northeast Florida"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Commercial concrete",
+     "description": "Warehouse and shop floors, parking areas, entrance pads and commercial sidewalks.",
+     "areaServed": "Jacksonville and Northeast Florida"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Tractor work",
+     "description": "Bush hogging, brush removal, spreading dirt and fill, and site prep.",
+     "areaServed": "Jacksonville and Northeast Florida"
+    }
+   }
+  ]
+ },
+ "makesOffer": {
+  "@type": "Offer",
+  "name": "Free on-site estimate",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "sameAs": [
+  "https://www.facebook.com/profile.php?id=100068889672768"
+ ],
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "opens": "09:00",
+   "closes": "17:00"
+  }
+ ]
+}

@@ -1,0 +1,884 @@
+[
+ {
+  "id": "gated-entrance-driveway-sunset",
+  "title": "Gated entrance drive",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/gated-entrance-driveway-sunset.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Gated entrance drive: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": true
+ },
+ {
+  "id": "stamped-red-patio-sunset",
+  "title": "Stamped and stained patio",
+  "category": "Patio",
+  "categories": [
+   "Patios"
+  ],
+  "location": null,
+  "src": "/assets/work/stamped-red-patio-sunset.webp",
+  "width": 909,
+  "height": 1224,
+  "alt": "Stamped and stained patio: concrete patio poured by Ladson Concrete in North Florida",
+  "service": "stamped-concrete",
+  "estimateType": "Patio",
+  "featured": true
+ },
+ {
+  "id": "steel-shop-apron-flag",
+  "title": "Steel shop apron",
+  "category": "Barn & shop",
+  "categories": [
+   "Barns & Shops"
+  ],
+  "location": null,
+  "src": "/assets/work/steel-shop-apron-flag.webp",
+  "width": 526,
+  "height": 701,
+  "alt": "Steel shop apron: concrete slab for a barn or shop poured by Ladson Concrete in North Florida",
+  "service": "pole-barn-shop-slabs",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "curved-walkway-live-oaks",
+  "title": "Curved walkway",
+  "category": "Walkway",
+  "categories": [
+   "Walkways"
+  ],
+  "location": null,
+  "src": "/assets/work/curved-walkway-live-oaks.webp",
+  "width": 787,
+  "height": 1400,
+  "alt": "Curved walkway: concrete walkway poured by Ladson Concrete in North Florida",
+  "service": "sidewalks-walkways",
+  "estimateType": "Walkway",
+  "featured": false,
+  "hires": "/assets/walkway-curve.webp"
+ },
+ {
+  "id": "new-build-driveway-farmhouse",
+  "title": "New-build driveway",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/new-build-driveway-farmhouse.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "New-build driveway: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "pole-barn-wide",
+  "title": "Open pole barn slab",
+  "category": "Barn & shop",
+  "categories": [
+   "Barns & Shops"
+  ],
+  "location": null,
+  "src": "/assets/pole-barn-wide.webp",
+  "width": 1440,
+  "height": 1077,
+  "alt": "Concrete slab under a wide open-sided pole barn",
+  "service": "pole-barn-shop-slabs",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "pool-deck-two-story-home",
+  "title": "Pool deck",
+  "category": "Patio",
+  "categories": [
+   "Patios"
+  ],
+  "location": null,
+  "src": "/assets/work/pool-deck-two-story-home.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Pool deck: concrete patio poured by Ladson Concrete in North Florida",
+  "service": "pool-decks",
+  "estimateType": "Patio",
+  "featured": true
+ },
+ {
+  "id": "large-pole-barn-pavilion-slab",
+  "title": "Large pole barn slab",
+  "category": "Barn & shop",
+  "categories": [
+   "Barns & Shops"
+  ],
+  "location": null,
+  "src": "/assets/work/large-pole-barn-pavilion-slab.webp",
+  "width": 1400,
+  "height": 1050,
+  "alt": "Large pole barn slab: concrete slab for a barn or shop poured by Ladson Concrete in North Florida",
+  "service": "pole-barn-shop-slabs",
+  "estimateType": "Slab",
+  "featured": true
+ },
+ {
+  "id": "commercial-sidewalk-warehouse",
+  "title": "Commercial sidewalk",
+  "category": "Walkway",
+  "categories": [
+   "Walkways",
+   "Commercial"
+  ],
+  "location": null,
+  "src": "/assets/work/commercial-sidewalk-warehouse.webp",
+  "width": 787,
+  "height": 1400,
+  "alt": "Commercial sidewalk: concrete walkway poured by Ladson Concrete in North Florida",
+  "service": "sidewalks-walkways",
+  "estimateType": "Walkway",
+  "featured": false,
+  "hires": "/assets/comm-sidewalk.webp"
+ },
+ {
+  "id": "curved-driveway-brick-ranch",
+  "title": "Curved driveway",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/curved-driveway-brick-ranch.webp",
+  "width": 720,
+  "height": 960,
+  "alt": "Curved driveway: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "steel-fabrication-shop-floor",
+  "title": "Steel fab shop floor",
+  "category": "Commercial",
+  "categories": [
+   "Commercial"
+  ],
+  "location": null,
+  "src": "/assets/work/steel-fabrication-shop-floor.webp",
+  "width": 1053,
+  "height": 1400,
+  "alt": "Steel fab shop floor: commercial concrete poured by Ladson Concrete in North Florida",
+  "service": "commercial-concrete",
+  "estimateType": "Commercial",
+  "featured": false,
+  "hires": "/assets/steel-shop.webp"
+ },
+ {
+  "id": "covered-porch-patio-extension",
+  "title": "Patio extension off covered porch",
+  "category": "Patio",
+  "categories": [
+   "Patios"
+  ],
+  "location": null,
+  "src": "/assets/work/covered-porch-patio-extension.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Patio extension off covered porch: concrete patio poured by Ladson Concrete in North Florida",
+  "service": "concrete-patios",
+  "estimateType": "Patio",
+  "featured": false
+ },
+ {
+  "id": "tractor-truck-trailer",
+  "title": "Truck and tractor, ready to roll",
+  "category": "Tractor work",
+  "categories": [
+   "Crew at Work",
+   "Tractor Work"
+  ],
+  "location": null,
+  "src": "/assets/work/tractor-truck-trailer.webp",
+  "width": 1118,
+  "height": 676,
+  "alt": "Tractor work: Ladson Concrete truck and tractor heading to a job in North Florida",
+  "service": "tractor-work",
+  "estimateType": "Tractor work",
+  "featured": false
+ },
+ {
+  "id": "commercial-pad",
+  "title": "Commercial parking pad",
+  "category": "Commercial",
+  "categories": [
+   "Commercial"
+  ],
+  "location": null,
+  "src": "/assets/commercial-pad.webp",
+  "width": 1419,
+  "height": 1046,
+  "alt": "New concrete pad poured in a commercial parking lot",
+  "service": "commercial-concrete",
+  "estimateType": "Commercial",
+  "featured": false
+ },
+ {
+  "id": "driveway-extension-crew",
+  "title": "Driveway extension, crew at work",
+  "category": "Driveway",
+  "categories": [
+   "Driveways",
+   "Crew at Work"
+  ],
+  "location": null,
+  "src": "/assets/work/driveway-extension-crew.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Driveway extension, crew at work: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "driveway-extensions",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "new-home-driveway-callahan",
+  "title": "New home driveway",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/new-home-driveway-callahan.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "New home driveway: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "wide-driveway-two-garages",
+  "title": "Wide driveway replacement",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/wide-driveway-two-garages.webp",
+  "width": 1400,
+  "height": 1050,
+  "alt": "Wide driveway replacement: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false,
+  "hires": "/assets/hero.webp"
+ },
+ {
+  "id": "shaded-driveway-replacement",
+  "title": "Driveway replacement",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/shaded-driveway-replacement.webp",
+  "width": 1400,
+  "height": 1034,
+  "alt": "Driveway replacement: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false,
+  "hires": "/assets/apron-gravel.webp"
+ },
+ {
+  "id": "curved-driveway-connector",
+  "title": "Curved drive connector",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/curved-driveway-connector.webp",
+  "width": 720,
+  "height": 960,
+  "alt": "Curved drive connector: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "curved-driveway-carport",
+  "title": "Curved drive to carport",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/curved-driveway-carport.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Curved drive to carport: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "long-driveway-fenced-lot",
+  "title": "Long driveway, fenced lot",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/long-driveway-fenced-lot.webp",
+  "width": 787,
+  "height": 1400,
+  "alt": "Long driveway, fenced lot: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "fresh-driveway-cones",
+  "title": "Fresh driveway pour",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/fresh-driveway-cones.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Fresh driveway pour: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false,
+  "hires": "/assets/drive-cones.webp"
+ },
+ {
+  "id": "driveway-replacement-ranch",
+  "title": "Driveway replacement",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/driveway-replacement-ranch.webp",
+  "width": 1049,
+  "height": 1400,
+  "alt": "Driveway replacement: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false,
+  "hires": "/assets/drive-narrow.webp"
+ },
+ {
+  "id": "driveway-apron-cottage",
+  "title": "Driveway and apron",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/driveway-apron-cottage.webp",
+  "width": 909,
+  "height": 1010,
+  "alt": "Driveway and apron: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "driveway-extension-curbside",
+  "title": "Driveway extension",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/driveway-extension-curbside.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Driveway extension: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "driveway-extensions",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "curb-apron-driveway",
+  "title": "Curb-to-garage driveway",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/curb-apron-driveway.webp",
+  "width": 917,
+  "height": 682,
+  "alt": "Curb-to-garage driveway: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "steps-callahan",
+  "title": "Front steps",
+  "category": "Steps",
+  "categories": [
+   "Walkways"
+  ],
+  "location": "Callahan, FL",
+  "src": "/assets/steps-callahan.webp",
+  "width": 540,
+  "height": 675,
+  "alt": "Wide poured concrete front steps at a home in Callahan, Florida",
+  "service": "concrete-steps",
+  "estimateType": "Steps",
+  "featured": false
+ },
+ {
+  "id": "broom-finish-driveway",
+  "title": "Broom finish driveway",
+  "category": "Driveway",
+  "categories": [
+   "Driveways"
+  ],
+  "location": null,
+  "src": "/assets/work/broom-finish-driveway.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Broom finish driveway: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "concrete-driveways",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "side-drive-widening",
+  "title": "Side drive widening",
+  "category": "Driveway",
+  "categories": [
+   "Driveways",
+   "Walkways"
+  ],
+  "location": null,
+  "src": "/assets/work/side-drive-widening.webp",
+  "width": 919,
+  "height": 630,
+  "alt": "Side drive widening: concrete driveway poured by Ladson Concrete in North Florida",
+  "service": "driveway-extensions",
+  "estimateType": "Driveway",
+  "featured": false
+ },
+ {
+  "id": "stamped-red-patio",
+  "title": "Stamped patio, sealed",
+  "category": "Patio",
+  "categories": [
+   "Patios"
+  ],
+  "location": null,
+  "src": "/assets/work/stamped-red-patio.webp",
+  "width": 909,
+  "height": 1224,
+  "alt": "Stamped patio, sealed: concrete patio poured by Ladson Concrete in North Florida",
+  "service": "stamped-concrete",
+  "estimateType": "Patio",
+  "featured": false
+ },
+ {
+  "id": "pool-deck-farmhouse",
+  "title": "Pool deck",
+  "category": "Patio",
+  "categories": [
+   "Patios"
+  ],
+  "location": null,
+  "src": "/assets/work/pool-deck-farmhouse.webp",
+  "width": 909,
+  "height": 1224,
+  "alt": "Pool deck: concrete patio poured by Ladson Concrete in North Florida",
+  "service": "pool-decks",
+  "estimateType": "Patio",
+  "featured": false
+ },
+ {
+  "id": "back-patio-extension-brick-home",
+  "title": "Back patio extension",
+  "category": "Patio",
+  "categories": [
+   "Patios"
+  ],
+  "location": null,
+  "src": "/assets/work/back-patio-extension-brick-home.webp",
+  "width": 910,
+  "height": 1226,
+  "alt": "Back patio extension: concrete patio poured by Ladson Concrete in North Florida",
+  "service": "concrete-patios",
+  "estimateType": "Patio",
+  "featured": false
+ },
+ {
+  "id": "back-patio-slab",
+  "title": "Back patio slab",
+  "category": "Patio",
+  "categories": [
+   "Patios"
+  ],
+  "location": null,
+  "src": "/assets/work/back-patio-slab.webp",
+  "width": 925,
+  "height": 511,
+  "alt": "Back patio slab: concrete patio poured by Ladson Concrete in North Florida",
+  "service": "concrete-patios",
+  "estimateType": "Patio",
+  "featured": false
+ },
+ {
+  "id": "porch-patio-addition",
+  "title": "Porch patio addition",
+  "category": "Patio",
+  "categories": [
+   "Patios"
+  ],
+  "location": null,
+  "src": "/assets/work/porch-patio-addition.webp",
+  "width": 909,
+  "height": 1224,
+  "alt": "Porch patio addition: concrete patio poured by Ladson Concrete in North Florida",
+  "service": "concrete-patios",
+  "estimateType": "Patio",
+  "featured": false,
+  "hires": "/assets/patio-ext.webp"
+ },
+ {
+  "id": "townhome-patio-slab",
+  "title": "Townhome patio slab",
+  "category": "Patio",
+  "categories": [
+   "Patios"
+  ],
+  "location": null,
+  "src": "/assets/work/townhome-patio-slab.webp",
+  "width": 1400,
+  "height": 1050,
+  "alt": "Townhome patio slab: concrete patio poured by Ladson Concrete in North Florida",
+  "service": "concrete-patios",
+  "estimateType": "Patio",
+  "featured": false
+ },
+ {
+  "id": "screen-porch-side-slab",
+  "title": "Side slab by screen porch",
+  "category": "Patio",
+  "categories": [
+   "Patios",
+   "Walkways"
+  ],
+  "location": null,
+  "src": "/assets/work/screen-porch-side-slab.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Side slab by screen porch: concrete patio poured by Ladson Concrete in North Florida",
+  "service": "concrete-patios",
+  "estimateType": "Patio",
+  "featured": false
+ },
+ {
+  "id": "garage-walkway",
+  "title": "Garage walkway",
+  "category": "Walkway",
+  "categories": [
+   "Walkways"
+  ],
+  "location": null,
+  "src": "/assets/work/garage-walkway.webp",
+  "width": 909,
+  "height": 1224,
+  "alt": "Garage walkway: concrete walkway poured by Ladson Concrete in North Florida",
+  "service": "sidewalks-walkways",
+  "estimateType": "Walkway",
+  "featured": false
+ },
+ {
+  "id": "roadside-public-sidewalk",
+  "title": "Public sidewalk",
+  "category": "Walkway",
+  "categories": [
+   "Walkways",
+   "Commercial"
+  ],
+  "location": null,
+  "src": "/assets/work/roadside-public-sidewalk.webp",
+  "width": 787,
+  "height": 1400,
+  "alt": "Public sidewalk: concrete walkway poured by Ladson Concrete in North Florida",
+  "service": "sidewalks-walkways",
+  "estimateType": "Walkway",
+  "featured": false
+ },
+ {
+  "id": "commercial-walkway-exposed-edge",
+  "title": "Commercial walkway",
+  "category": "Walkway",
+  "categories": [
+   "Walkways",
+   "Commercial"
+  ],
+  "location": null,
+  "src": "/assets/work/commercial-walkway-exposed-edge.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Commercial walkway: concrete walkway poured by Ladson Concrete in North Florida",
+  "service": "sidewalks-walkways",
+  "estimateType": "Walkway",
+  "featured": false
+ },
+ {
+  "id": "pole-barn-slab",
+  "title": "Pole barn slab",
+  "category": "Barn & shop",
+  "categories": [
+   "Barns & Shops"
+  ],
+  "location": null,
+  "src": "/assets/work/pole-barn-slab.webp",
+  "width": 787,
+  "height": 1400,
+  "alt": "Pole barn slab: concrete slab for a barn or shop poured by Ladson Concrete in North Florida",
+  "service": "pole-barn-shop-slabs",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "wood-carport-slab",
+  "title": "Carport slab",
+  "category": "Barn & shop",
+  "categories": [
+   "Barns & Shops"
+  ],
+  "location": null,
+  "src": "/assets/work/wood-carport-slab.webp",
+  "width": 720,
+  "height": 960,
+  "alt": "Carport slab: concrete slab for a barn or shop poured by Ladson Concrete in North Florida",
+  "service": "rv-parking-pads",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "equipment-barn-floor",
+  "title": "Equipment barn floor",
+  "category": "Barn & shop",
+  "categories": [
+   "Barns & Shops"
+  ],
+  "location": null,
+  "src": "/assets/work/equipment-barn-floor.webp",
+  "width": 720,
+  "height": 960,
+  "alt": "Equipment barn floor: concrete slab for a barn or shop poured by Ladson Concrete in North Florida",
+  "service": "pole-barn-shop-slabs",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "steel-shop-apron",
+  "title": "Steel shop apron",
+  "category": "Barn & shop",
+  "categories": [
+   "Barns & Shops"
+  ],
+  "location": null,
+  "src": "/assets/work/steel-shop-apron.webp",
+  "width": 443,
+  "height": 590,
+  "alt": "Steel shop apron: concrete slab for a barn or shop poured by Ladson Concrete in North Florida",
+  "service": "pole-barn-shop-slabs",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "shop-apron-walkway-crew",
+  "title": "Shop apron, crew at work",
+  "category": "Barn & shop",
+  "categories": [
+   "Barns & Shops",
+   "Crew at Work"
+  ],
+  "location": null,
+  "src": "/assets/work/shop-apron-walkway-crew.webp",
+  "width": 720,
+  "height": 960,
+  "alt": "Shop apron, crew at work: concrete slab for a barn or shop poured by Ladson Concrete in North Florida",
+  "service": "pole-barn-shop-slabs",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "garage-apron-wooded-lot",
+  "title": "Garage apron",
+  "category": "Barn & shop",
+  "categories": [
+   "Barns & Shops"
+  ],
+  "location": null,
+  "src": "/assets/work/garage-apron-wooded-lot.webp",
+  "width": 910,
+  "height": 1227,
+  "alt": "Garage apron: concrete slab for a barn or shop poured by Ladson Concrete in North Florida",
+  "service": "pole-barn-shop-slabs",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "shed-slab-open-field",
+  "title": "Shed slab",
+  "category": "Slab",
+  "categories": [
+   "Slabs"
+  ],
+  "location": null,
+  "src": "/assets/work/shed-slab-open-field.webp",
+  "width": 1400,
+  "height": 1050,
+  "alt": "Shed slab: concrete slab poured by Ladson Concrete in North Florida",
+  "service": "rv-parking-pads",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "yard-slab-extension",
+  "title": "Yard slab extension",
+  "category": "Slab",
+  "categories": [
+   "Slabs"
+  ],
+  "location": null,
+  "src": "/assets/work/yard-slab-extension.webp",
+  "width": 1400,
+  "height": 1050,
+  "alt": "Yard slab extension: concrete slab poured by Ladson Concrete in North Florida",
+  "service": "concrete-slabs",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "house-pad-slab",
+  "title": "Slab pour",
+  "category": "Slab",
+  "categories": [
+   "Slabs"
+  ],
+  "location": null,
+  "src": "/assets/work/house-pad-slab.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Slab pour: concrete slab poured by Ladson Concrete in North Florida",
+  "service": "concrete-slabs",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "slab-under-oaks",
+  "title": "Slab under the oaks",
+  "category": "Slab",
+  "categories": [
+   "Slabs"
+  ],
+  "location": null,
+  "src": "/assets/work/slab-under-oaks.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Slab under the oaks: concrete slab poured by Ladson Concrete in North Florida",
+  "service": "concrete-slabs",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "wooded-lot-slab",
+  "title": "Slab, wooded lot",
+  "category": "Slab",
+  "categories": [
+   "Slabs"
+  ],
+  "location": null,
+  "src": "/assets/work/wooded-lot-slab.webp",
+  "width": 909,
+  "height": 1224,
+  "alt": "Slab, wooded lot: concrete slab poured by Ladson Concrete in North Florida",
+  "service": "concrete-slabs",
+  "estimateType": "Slab",
+  "featured": false
+ },
+ {
+  "id": "warehouse-floor",
+  "title": "Warehouse floor",
+  "category": "Commercial",
+  "categories": [
+   "Commercial"
+  ],
+  "location": null,
+  "src": "/assets/work/warehouse-floor.webp",
+  "width": 917,
+  "height": 682,
+  "alt": "Warehouse floor: commercial concrete poured by Ladson Concrete in North Florida",
+  "service": "commercial-concrete",
+  "estimateType": "Commercial",
+  "featured": false,
+  "hires": "/assets/warehouse-floor.webp"
+ },
+ {
+  "id": "commercial-drive-roll-up-door",
+  "title": "Commercial drive and walkway",
+  "category": "Commercial",
+  "categories": [
+   "Commercial"
+  ],
+  "location": null,
+  "src": "/assets/work/commercial-drive-roll-up-door.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Commercial drive and walkway: commercial concrete poured by Ladson Concrete in North Florida",
+  "service": "commercial-concrete",
+  "estimateType": "Commercial",
+  "featured": false
+ },
+ {
+  "id": "roll-up-door-pad",
+  "title": "Roll-up door pad",
+  "category": "Commercial",
+  "categories": [
+   "Commercial",
+   "Crew at Work"
+  ],
+  "location": null,
+  "src": "/assets/work/roll-up-door-pad.webp",
+  "width": 1050,
+  "height": 1400,
+  "alt": "Roll-up door pad: commercial concrete poured by Ladson Concrete in North Florida",
+  "service": "commercial-concrete",
+  "estimateType": "Commercial",
+  "featured": false
+ },
+ {
+  "id": "raised-commercial-slab",
+  "title": "Raised commercial slab",
+  "category": "Commercial",
+  "categories": [
+   "Commercial"
+  ],
+  "location": null,
+  "src": "/assets/work/raised-commercial-slab.webp",
+  "width": 909,
+  "height": 1224,
+  "alt": "Raised commercial slab: commercial concrete poured by Ladson Concrete in North Florida",
+  "service": "commercial-concrete",
+  "estimateType": "Commercial",
+  "featured": false
+ }
+]
