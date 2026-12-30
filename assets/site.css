@@ -560,3 +560,22 @@ img[src*="tractor-truck-trailer"]{object-position:88% center!important}
 .tcard p{margin:10px 0 0;color:var(--muted)}
 .tcard .more{margin-top:auto;padding-top:16px}
 @media(max-width:900px){.tcards{grid-template-columns:1fr}}
+/* guides */
+.upd{color:#a7b1b6;font-size:15px;margin:22px 0 0}
+.guide{display:grid;grid-template-columns:220px minmax(0,1fr);gap:60px;align-items:start}
+.gtoc{position:sticky;top:110px;display:grid;gap:11px;font-size:15px}
+.gtoc a{color:var(--muted);text-decoration:none}.gtoc a:hover{color:var(--teal-ink)}
+.gbody{font-size:18px;line-height:1.65}
+.gbody h2{font-size:clamp(25px,2.7vw,34px);font-weight:850;line-height:1.12;margin:58px 0 18px;scroll-margin-top:110px}
+.gbody h2:first-child{margin-top:0}
+.gbody p{margin:0 0 18px;max-width:700px}
+.gbody ul,.gbody ol{margin:0 0 22px;padding-left:22px;max-width:700px;display:grid;gap:12px}
+.gbody ul{list-style:disc}.gbody ol{list-style:decimal}
+.gbody li::marker{color:var(--teal-ink);font-weight:700}
+.gbody a{color:var(--teal-ink);font-weight:650}
+.gbody .note{font-size:16px;color:var(--muted)}
+.ptable{margin:28px 0 26px;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden;font-size:15.5px;line-height:1.5}
+.pr{display:grid;grid-template-columns:1fr 1.35fr 1.35fr .95fr;gap:20px;padding:18px 22px;border-top:1px solid var(--line)}
+.pr.ph{border-top:0;background:var(--ink);color:#fff;font-weight:700;font-size:14.5px}
+.pl a{display:block;font-size:15px;overflow-wrap:anywhere}.pl a+a{margin-top:6px}
+@media(max-width:900px){.guide{grid-template-columns:minmax(0,1fr);gap:40px}.gtoc{position:static}.pr.ph{display:none}.pr{grid-template-columns:1fr;gap:10px}.pr:nth-child(2){border-top:0}.pr b{font-size:18px}.pr [data-l]::before{content:attr(data-l);display:block;font-size:13.5px;color:var(--muted);font-weight:650}}

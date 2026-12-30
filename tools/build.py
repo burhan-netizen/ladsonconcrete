@@ -4,6 +4,7 @@ from PIL import Image
 from services import S
 from reviews_page import GROUPS,REPEAT,FIRST
 from towns import T as TOWNS
+from guides import G
 os.chdir('..'); idx=open('index.html').read(); B='https://www.ladsonconcretefl.com'; D='2026-12-30'
 e=lambda s:html.escape(s,quote=True).replace('&#x27;',"'")
 css=re.search(r'<style>(.*?)</style>',idx,re.S).group(1).replace('url(assets/','url(/assets/')
@@ -62,7 +63,7 @@ for s in S:
 <meta property="og:image" content="{og}">
 <meta name="twitter:card" content="summary_large_image">
 {head0.strip()}
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="stylesheet" href="/assets/site.css?v=5">
 <script>document.documentElement.classList.add('js');window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
@@ -243,7 +244,7 @@ for t in TOWNS:
   <div class="wrap">
     <h2 class="h2 rv" style="margin-top:0">{e(t['permh'])}</h2>
     <div class="last-grid">{''.join(f'<div class="rv"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a,b in t['perm'])}</div>
-    <p class="src">Rules change, so confirm yours before work starts. Source: <a href="{e(t['src'][0])}" target="_blank" rel="noopener">{e(t['src'][1])}</a>, checked December 2026.</p>
+    <p class="src">Rules change, so confirm yours before work starts. Source: <a href="{e(t['src'][0])}" target="_blank" rel="noopener">{e(t['src'][1])}</a>, checked December 2026. More in our <a href="/guides/driveway-permits-jacksonville-nassau">driveway and slab permit guide</a>.</p>
   </div>
 </section>
 
@@ -304,9 +305,51 @@ main=f"""<main>
 {contact}
 </main>"""
 open('service-areas.html','w').write(shell(main,HT,HD,u,B+'/assets/work/fresh-driveway-cones.webp',{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":u,"url":u,"name":HT,"description":HD,"about":{"@id":B+"/#business"}},crumb(("Home",B+"/"),("Service areas",u))]}))
+# ---- guides ----
+os.makedirs('guides',exist_ok=True)
+for g in G:
+    u=f'{B}/guides/{g["slug"]}'; hi,ha=g['hero']; og=B+'/'+img(hi,True)[1]; plain=re.sub('<[^>]+>','',g['h1'])
+    assert len(g['title'])<=62 and len(g['desc'])<=165,(len(g['title']),len(g['desc']))
+    ld={"@context":"https://schema.org","@graph":[
+     {"@type":"Article","@id":u+"#article","headline":plain,"description":g['desc'],"image":og,"datePublished":g.get('date',D),"dateModified":D,"mainEntityOfPage":u,"author":{"@type":"Organization","@id":B+"/#business","name":"Ladson Concrete","url":B+"/"},"publisher":{"@id":B+"/#business"}},
+     crumb(("Home",B+"/"),(g['crumb'],u)),
+     {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in g['faq']]}]}
+    day=datetime.date.fromisoformat(D)
+    main=f"""<main>
+<section class="phero" id="hero">
+  <div class="wrap phero-grid">
+    <div>
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / {e(g['crumb'])}</nav>
+      <h1>{g['h1']}</h1>
+      <p class="sub">{e(g['sub'])}</p>
+      <p class="upd">By Ladson Concrete. Checked {day.day} {day:%B %Y}.</p>
+    </div>
+    <div class="phero-img">{tag(hi,ha,True,'fetchpriority="high"')}</div>
+  </div>
+</section>
+<section class="pad"><div class="wrap guide">
+  <nav class="gtoc" aria-label="On this page"><b>On this page</b>{''.join(f'<a href="#{i}">{e(x)}</a>' for i,x in g['toc'])}</nav>
+  <article class="gbody">{g['body']}
+  <p class="note">This is general information, not legal advice. Rules and fees change, so confirm yours with the office before work starts.</p></article>
+</div></section>
+<section class="faq pad" id="faq">
+  <div class="wrap faq-grid">
+    <div><h2 class="h2 rv" style="margin-top:0">Quick <em>answers</em></h2><p class="lead">Not sure about your address? Call or text Gage and ask.</p></div>
+    <div>{''.join(f'<div class="qa"><button aria-expanded="false">{e(q)}<span class="pm"></span></button><div class="ans"><p>{e(a)}</p></div></div>' for q,a in g['faq'])}</div>
+  </div>
+</section>
+<section class="pad"><div class="wrap">
+  <h2 class="h2 rv" style="margin-top:0">Planning <em>the job?</em></h2>
+  <div class="rel">{''.join(f'<a class="svc" href="/{r}">{tag(bys[r]["hero"][0],"")}<div class="svc-body"><h3>{e(bys[r]["name"])}</h3><span class="more">See details {arrow}</span></div></a>' for r in g['rel'])}</div>
+  <p class="areas">See the notes for your town: {', '.join(tl(t['slug']) for t in TOWNS)}.</p>
+</div></section>
+
+{contact}
+</main>"""
+    open(f'guides/{g["slug"]}.html','w').write(shell(main,g['title'],g['desc'],u,og,ld))
 sm=open('sitemap.xml').read(); sm=re.sub(r'\s*<!--svc-->.*?<!--/svc-->','',sm,flags=re.S)
 sm=re.sub(r'<lastmod>[^<]*</lastmod>',f'<lastmod>{D}</lastmod>',sm,count=1)
-sm=sm.replace('</urlset>','  <!--svc-->\n'+''.join(f'  <url><loc>{B}/{s["slug"]}</loc><lastmod>{D}</lastmod></url>\n' for s in S)+f'  <url><loc>{B}/reviews</loc><lastmod>{D}</lastmod></url>\n'+f'  <url><loc>{B}/service-areas</loc><lastmod>{D}</lastmod></url>\n'+''.join(f'  <url><loc>{B}/service-areas/{t["slug"]}</loc><lastmod>{D}</lastmod></url>\n' for t in TOWNS)+'  <!--/svc-->\n</urlset>')
+sm=sm.replace('</urlset>','  <!--svc-->\n'+''.join(f'  <url><loc>{B}/{s["slug"]}</loc><lastmod>{D}</lastmod></url>\n' for s in S)+f'  <url><loc>{B}/reviews</loc><lastmod>{D}</lastmod></url>\n'+f'  <url><loc>{B}/service-areas</loc><lastmod>{D}</lastmod></url>\n'+''.join(f'  <url><loc>{B}/service-areas/{t["slug"]}</loc><lastmod>{D}</lastmod></url>\n' for t in TOWNS)+''.join(f'  <url><loc>{B}/guides/{g["slug"]}</loc><lastmod>{D}</lastmod></url>\n' for g in G)+'  <!--/svc-->\n</urlset>')
 open('sitemap.xml','w').write(sm)
-l=open('llms.txt').read(); l=re.sub(r'\n- \[(?!Home).*','',l).rstrip()+''.join(f'\n- [{s["name"]}]({B}/{s["slug"]}): {s["sub"].split(". ")[0].rstrip(".")}' for s in S)+f'\n- [Reviews]({B}/reviews): all 43 Google reviews, sorted by job\n- [Service areas]({B}/service-areas): all towns served'+''.join(f'\n- [{t["name"]}, FL]({B}/service-areas/{t["slug"]}): {t["blurb"].rstrip(".")}' for t in TOWNS)+'\n'
+l=open('llms.txt').read(); l=re.sub(r'\n- \[(?!Home).*','',l).rstrip()+''.join(f'\n- [{s["name"]}]({B}/{s["slug"]}): {s["sub"].split(". ")[0].rstrip(".")}' for s in S)+f'\n- [Reviews]({B}/reviews): all 43 Google reviews, sorted by job\n- [Service areas]({B}/service-areas): all towns served'+''.join(f'\n- [{t["name"]}, FL]({B}/service-areas/{t["slug"]}): {t["blurb"].rstrip(".")}' for t in TOWNS)+''.join(f'\n- [{re.sub("<[^>]+>","",g["h1"])}]({B}/guides/{g["slug"]}): {g["desc"].rstrip(".")}' for g in G)+'\n'
 open('llms.txt','w').write(l); print(len(S),'service pages',len(TOWNS),'town pages')
