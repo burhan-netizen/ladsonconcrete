@@ -3,6 +3,7 @@ import re,html,json,datetime,os
 from PIL import Image
 from services import S
 from reviews_page import GROUPS,REPEAT,FIRST
+from towns import T as TOWNS
 os.chdir('..'); idx=open('index.html').read(); B='https://www.ladsonconcretefl.com'; D='2026-12-30'
 e=lambda s:html.escape(s,quote=True).replace('&#x27;',"'")
 css=re.search(r'<style>(.*?)</style>',idx,re.S).group(1).replace('url(assets/','url(/assets/')
@@ -28,7 +29,8 @@ def img(k,big=False):
 def tag(k,alt,big=False,attr='loading="lazy" decoding="async"'):
     s,f=img(k,big); w,h=Image.open(s).size
     return f'<img src="/{s}" data-full="/{f}" width="{w}" height="{h}" alt="{e(alt)}" {attr}>'
-bys={s['slug']:s for s in S}
+bys={s['slug']:s for s in S}; byt={t['slug']:t for t in TOWNS}
+tl=lambda k:f'<a href="/service-areas/{k}">{byt[k]["name"]}</a>'
 head0=idx[idx.index('<link rel="icon"'):idx.index('<link rel="preload"')]
 for s in S:
     u=f'{B}/{s["slug"]}'; hi,ha=s['hero']; og=B+'/'+img(hi,True)[1]
@@ -60,7 +62,7 @@ for s in S:
 <meta property="og:image" content="{og}">
 <meta name="twitter:card" content="summary_large_image">
 {head0.strip()}
-<link rel="stylesheet" href="/assets/site.css?v=2">
+<link rel="stylesheet" href="/assets/site.css?v=3">
 <script>document.documentElement.classList.add('js');window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
@@ -125,7 +127,7 @@ for s in S:
   <div class="wrap">
     <h2 class="h2 rv" style="margin-top:0">Often done <em>together</em></h2>
     <div class="rel">{''.join(f'<a class="svc" href="/{r}">{tag(bys[r]["hero"][0],"")}<div class="svc-body"><h3>{e(bys[r]["name"])}</h3><span class="more">See details {arrow}</span></div></a>' for r in s['rel'])}</div>
-    <p class="areas">Ladson Concrete is based in Bryceville and works across Jacksonville, Callahan, Hilliard, Yulee, Fernandina Beach, Baldwin, Macclenny, Orange Park and Middleburg.</p>
+    <p class="areas">Ladson Concrete is based in {tl('bryceville-fl')} and works across <a href="/">Jacksonville</a>, {tl('callahan-fl')}, {tl('hilliard-fl')}, {tl('yulee-fl')}, {tl('fernandina-beach-fl')}, {tl('baldwin-fl')}, {tl('macclenny-fl')}, {tl('orange-park-fl')} and {tl('middleburg-fl')}.</p>
   </div>
 </section>
 
@@ -187,9 +189,124 @@ main=f'''<main>
 page=re.sub(r'<main>.*?</main>',lambda m:main,page,count=1,flags=re.S)
 assert '\u2014' not in page and page.count('<li class="gr')==43
 open('reviews.html','w').write(page)
+# ---- /service-areas and town pages ----
+alts={k:a for s in S for k,a in s['gal']+[s['hero']]}
+alts['long-driveway-fenced-lot']='Long driveway beside a fenced lot'; alts['new-build-driveway-farmhouse']='New driveway at a farmhouse'
+def shell(main,title,desc,u,og,ld):
+    b=S[0]; p=open(b['slug']+'.html').read()
+    p=p.replace(f"<title>{e(b['title'])}",f'<title>{e(title)}').replace(f'content="{e(b["title"])}"',f'content="{e(title)}"').replace(e(b['desc']),e(desc)).replace(f'{B}/{b["slug"]}"',f'{u}"')
+    p=re.sub(r'(<meta property="og:image" content=")[^"]*',lambda m:m.group(1)+og,p)
+    p=re.sub(r'<script type="application/ld\+json">.*?</script>',lambda m:'<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False)+'</script>',p,count=1,flags=re.S)
+    p=re.sub(r'<main>.*?</main>',lambda m:main,p,count=1,flags=re.S)
+    assert '\u2014' not in p and '\u2013' not in p,u
+    return p
+prov={"@type":"GeneralContractor","@id":B+"/#business","name":"Ladson Concrete","url":B+"/","telephone":"+1-904-631-5038"}
+crumb=lambda *x:{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":l} for i,(n,l) in enumerate(x)]}
+os.makedirs('service-areas',exist_ok=True)
+def card(k):
+    t=byt[k]; return f'<a class="tcard rv" href="/service-areas/{k}"><small>{t["county"]}</small><h3>{t["name"]}</h3><p>{e(t["blurb"])}</p><span class="more">Concrete in {t["name"]} {arrow}</span></a>'
+for t in TOWNS:
+    u=f'{B}/service-areas/{t["slug"]}'; hi,ha=t['hero']; n=t['name']; cap=t.get('capt',{})
+    assert len(t['title'])<=62 and len(t['desc'])<=165,(n,len(t['title']),len(t['desc']))
+    ld={"@context":"https://schema.org","@graph":[
+     {"@type":"Service","@id":u+"#service","name":f"Concrete contractor in {n}, FL","serviceType":"Concrete contractor","description":t['desc'],"url":u,"image":B+'/'+img(hi,True)[1],"provider":prov,
+      "areaServed":{"@type":"Place","name":f"{n}, FL","containedInPlace":{"@type":"AdministrativeArea","name":t['county']+", FL"}}},
+     crumb(("Home",B+"/"),("Service areas",B+"/service-areas"),(n,u)),
+     {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in t['faq']]}]}
+    c2=contact.replace('<input id="f-town" name="town">',f'<input id="f-town" name="town" value="{n}">'); assert c2!=contact
+    local='The first driveway is in Callahan. The rest are our jobs from across Northeast Florida.' if cap else 'Our own jobs from across Northeast Florida.'
+    main=f"""<main>
+<section class="phero" id="hero">
+  <div class="wrap phero-grid">
+    <div>
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/service-areas">Service areas</a> / {n}</nav>
+      <h1>{t['h1']}</h1>
+      <p class="sub">{e(t['sub'])}</p>
+      <div class="hero-ctas"><a class="btn btn-teal" href="#quote">Get a Free Estimate</a>{call.replace('btn-teal','btn-ghost')}</div>
+      <a class="gline" href="/reviews">{stars}<span>5.0 from 43 Google reviews</span></a>
+    </div>
+    <div class="phero-img">{tag(hi,ha,True,'fetchpriority="high"')}</div>
+  </div>
+</section>
+
+<section class="pad">
+  <div class="wrap">
+    <div class="intro-grid">
+      <h2 class="h2 rv" style="margin-top:0">{t['h2']}</h2>
+      <div class="rv d1">{''.join(f'<p>{e(x)}</p>' for x in t['intro'])}</div>
+    </div>
+    <div class="opts">{''.join(f'<a class="ocard olink rv" href="/{l}"><h3>{e(a)}</h3><p>{e(b)}</p><span class="more">{e(bys[l]["name"])} {arrow}</span></a>' for a,b,l in t['opts'])}</div>
+  </div>
+</section>
+
+<section class="dark pad" id="permits">
+  <div class="wrap">
+    <h2 class="h2 rv" style="margin-top:0">{e(t['permh'])}</h2>
+    <div class="last-grid">{''.join(f'<div class="rv"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a,b in t['perm'])}</div>
+    <p class="src">Rules change, so confirm yours before work starts. Source: <a href="{e(t['src'][0])}" target="_blank" rel="noopener">{e(t['src'][1])}</a>, checked December 2026.</p>
+  </div>
+</section>
+
+<section class="services pad" id="photos">
+  <div class="wrap">
+    <h2 class="h2 rv" style="margin-top:0">Real jobs, <em>no stock photos</em></h2>
+    <p class="lead">{local}</p>
+    <div class="pgal">{''.join(f'<button type="button" class="gitem" aria-label="Enlarge photo: {e(cap.get(k,alts[k]))}">{tag(k,cap.get(k,alts[k])+", by Ladson Concrete"+("" if "Callahan, FL" in cap.get(k,alts[k]) else " in Northeast Florida"))}</button>' for k in t['gal'])}</div>
+  </div>
+</section>
+
+<section class="pad" id="page-reviews">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h2 rv" style="margin-top:0">What customers <em>say</em></h2><a class="btn btn-line" href="/reviews">Read all 43 reviews</a></div>
+    <ul class="prev-grid">{''.join(cards[r].replace('class="gr more"','class="gr"') for r in t['rev'])}</ul>
+  </div>
+</section>
+
+<section class="faq pad" id="faq">
+  <div class="wrap faq-grid">
+    <div><h2 class="h2 rv" style="margin-top:0">{n} <em>questions</em></h2><p class="lead">Something not covered here? Call or text Gage and ask.</p></div>
+    <div>{''.join(f'<div class="qa"><button aria-expanded="false">{e(q)}<span class="pm"></span></button><div class="ans"><p>{e(a)}</p></div></div>' for q,a in t['faq'])}</div>
+  </div>
+</section>
+
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h2 rv" style="margin-top:0">Also <em>nearby</em></h2><a class="btn btn-line" href="/service-areas">All service areas</a></div>
+    <div class="tcards">{''.join(card(k) for k in t['near'])}</div>
+  </div>
+</section>
+
+{c2}
+</main>"""
+    open(f'service-areas/{t["slug"]}.html','w').write(shell(main,t['title'],t['desc'],u,B+'/'+img(hi,True)[1],ld))
+HT='Service Areas | Concrete Contractor, Northeast Florida'; HD='Ladson Concrete works in Jacksonville, Bryceville, Callahan, Hilliard, Yulee, Fernandina Beach, Baldwin, Macclenny, Orange Park and Middleburg, FL.'
+assert len(HD)<=165
+u=B+'/service-areas'
+frame=re.search(r'<iframe title="Ladson Concrete service area map.*?</iframe>',idx,re.S).group(0)
+main=f"""<main>
+<section class="phero" id="hero">
+  <div class="wrap phero-grid">
+    <div>
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / Service areas</nav>
+      <h1>Where we <em>pour concrete</em></h1>
+      <p class="sub">Based in Bryceville and working across Duval, Nassau, Baker and Clay counties. Pick your town for local permit notes and the work we do there.</p>
+      <div class="hero-ctas"><a class="btn btn-teal" href="#quote">Get a Free Estimate</a>{call.replace('btn-teal','btn-ghost')}</div>
+    </div>
+    <div class="map">{frame}<div class="pin"><small>Home base</small>Bryceville, FL</div></div>
+  </div>
+</section>
+<section class="pad"><div class="wrap">
+  <h2 class="h2" style="margin-top:0">Pick your <em>town</em></h2>
+  <div class="tcards">{''.join(card(t['slug']) for t in TOWNS)}</div>
+  <p class="areas">In Jacksonville? Start with our <a href="/">homepage</a>. We work on the Westside, the Northside and across the city. Don't see your town? Call or text Gage. If we can get a truck there, we'll pour it.</p>
+</div></section>
+
+{contact}
+</main>"""
+open('service-areas.html','w').write(shell(main,HT,HD,u,B+'/assets/work/fresh-driveway-cones.webp',{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":u,"url":u,"name":HT,"description":HD,"about":{"@id":B+"/#business"}},crumb(("Home",B+"/"),("Service areas",u))]}))
 sm=open('sitemap.xml').read(); sm=re.sub(r'\s*<!--svc-->.*?<!--/svc-->','',sm,flags=re.S)
 sm=re.sub(r'<lastmod>[^<]*</lastmod>',f'<lastmod>{D}</lastmod>',sm,count=1)
-sm=sm.replace('</urlset>','  <!--svc-->\n'+''.join(f'  <url><loc>{B}/{s["slug"]}</loc><lastmod>{D}</lastmod></url>\n' for s in S)+f'  <url><loc>{B}/reviews</loc><lastmod>{D}</lastmod></url>\n'+'  <!--/svc-->\n</urlset>')
+sm=sm.replace('</urlset>','  <!--svc-->\n'+''.join(f'  <url><loc>{B}/{s["slug"]}</loc><lastmod>{D}</lastmod></url>\n' for s in S)+f'  <url><loc>{B}/reviews</loc><lastmod>{D}</lastmod></url>\n'+f'  <url><loc>{B}/service-areas</loc><lastmod>{D}</lastmod></url>\n'+''.join(f'  <url><loc>{B}/service-areas/{t["slug"]}</loc><lastmod>{D}</lastmod></url>\n' for t in TOWNS)+'  <!--/svc-->\n</urlset>')
 open('sitemap.xml','w').write(sm)
-l=open('llms.txt').read(); l=re.sub(r'\n- \[(?!Home).*','',l).rstrip()+''.join(f'\n- [{s["name"]}]({B}/{s["slug"]}): {s["sub"].split(". ")[0].rstrip(".")}' for s in S)+f'\n- [Reviews]({B}/reviews): all 43 Google reviews, sorted by job\n'
-open('llms.txt','w').write(l); print(len(S),'pages')
+l=open('llms.txt').read(); l=re.sub(r'\n- \[(?!Home).*','',l).rstrip()+''.join(f'\n- [{s["name"]}]({B}/{s["slug"]}): {s["sub"].split(". ")[0].rstrip(".")}' for s in S)+f'\n- [Reviews]({B}/reviews): all 43 Google reviews, sorted by job\n- [Service areas]({B}/service-areas): all towns served'+''.join(f'\n- [{t["name"]}, FL]({B}/service-areas/{t["slug"]}): {t["blurb"].rstrip(".")}' for t in TOWNS)+'\n'
+open('llms.txt','w').write(l); print(len(S),'service pages',len(TOWNS),'town pages')

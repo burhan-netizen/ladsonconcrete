@@ -50,3 +50,17 @@ img[src*="tractor-truck-trailer"]{object-position:88% center!important}
 .rscore .stars svg{width:28px;height:28px}
 .rscore p{margin:14px 0 22px}
 @media(max-width:900px){.rgroup{grid-template-columns:1fr;gap:26px;padding:42px 0}.rscore{justify-self:start;max-width:none}.rep-grid{grid-template-columns:1fr}}
+/* town pages */
+.olink{display:block;text-decoration:none;color:inherit;transition:border-color .2s}
+.olink:hover,.tcard:hover{border-color:var(--teal)}
+.olink .more,.tcard .more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:700;color:var(--teal-ink)}
+.olink .more svg,.tcard .more svg{width:18px;height:18px}
+.src{color:var(--muted-d);font-size:15px;margin:34px 0 0}
+.src a{color:#fff}
+.tcards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.tcard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;text-decoration:none;color:inherit;transition:border-color .2s}
+.tcard small{color:var(--muted);font-size:14px}
+.tcard h3{font-size:23px;font-weight:800;margin-top:4px}
+.tcard p{margin:10px 0 0;color:var(--muted)}
+.tcard .more{margin-top:auto;padding-top:16px}
+@media(max-width:900px){.tcards{grid-template-columns:1fr}}
