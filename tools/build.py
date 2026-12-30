@@ -62,7 +62,7 @@ for s in S:
 <meta property="og:image" content="{og}">
 <meta name="twitter:card" content="summary_large_image">
 {head0.strip()}
-<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 <script>document.documentElement.classList.add('js');window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
