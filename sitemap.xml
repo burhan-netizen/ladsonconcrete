@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.ladsonconcretefl.com/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.ladsonconcretefl.com/assets/hero.webp</image:loc><image:caption>Concrete driveway poured by Ladson Concrete in Jacksonville, FL</image:caption></image:image>
@@ -58,4 +58,18 @@
     <image:image><image:loc>https://www.ladsonconcretefl.com/assets/work/raised-commercial-slab.webp</image:loc><image:caption>Raised commercial slab: commercial concrete poured by Ladson Concrete in North Florida</image:caption></image:image>
     <image:image><image:loc>https://www.ladsonconcretefl.com/assets/work/tractor-truck-trailer.webp</image:loc><image:caption>Ladson Concrete truck and tractor for tractor work in North Florida</image:caption></image:image>
   </url>
+  <!--svc-->
+  <url><loc>https://www.ladsonconcretefl.com/concrete-driveways</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.ladsonconcretefl.com/driveway-extensions</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.ladsonconcretefl.com/concrete-patios</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.ladsonconcretefl.com/stamped-concrete</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.ladsonconcretefl.com/pool-decks</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.ladsonconcretefl.com/sidewalks-walkways</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.ladsonconcretefl.com/concrete-steps</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.ladsonconcretefl.com/concrete-slabs</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.ladsonconcretefl.com/pole-barn-shop-slabs</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.ladsonconcretefl.com/rv-parking-pads</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.ladsonconcretefl.com/commercial-concrete</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://www.ladsonconcretefl.com/tractor-work</loc><lastmod>2026-12-30</lastmod></url>
+  <!--/svc-->
 </urlset>
