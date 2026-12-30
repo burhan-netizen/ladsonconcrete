@@ -31,3 +31,4 @@
 @media(max-width:900px){.phero-grid,.intro-grid{grid-template-columns:1fr;gap:34px}.phero-img{aspect-ratio:4/3;max-height:none}.last-grid,.prev-grid,.rel{grid-template-columns:1fr}.pgal{columns:2}.rel .svc{min-height:230px}}
 @media(max-width:640px){.opts{grid-template-columns:1fr}.phero{padding:34px 0 50px}.pgal{column-gap:12px}.pgal .gitem{margin-bottom:12px}}
 @media(max-width:900px){.phero h1{font-size:clamp(22px,7.3vw,50px)}}
+img[src*="tractor-truck-trailer"]{object-position:88% center!important}
